@@ -6,14 +6,16 @@ Team ZZ
 s.freire@uniandes.edu.co [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.freire)
 * Martin Santiago Galván Castro - ms.galvan@uniandes.edu.co [LinkMartin](https://gitlab.virtual.uniandes.edu.co/ms.galvan)
 *
-*
+*  
 
-Problem 1: Food waste in Bogota
+TODO: arreglar esta wiki.
 
-Problem 2: Recycable and reusable materials at the university  
+Problem 1: Food waste in Bogota *Juan*
 
-Problem 3: Clothes in Bogota (Reuse)  
+Problem 2: Recycable and reusable materials at the university   *Cristian Acuña*
 
-Problem 4: University marketplace/ bartering app
+Problem 3: Clothes in Bogota (Reuse)  *Luimarco*
+
+Problem 4: University marketplace/ bartering app *Samuel* *Martin*
 
 **Tabla de contenido**
