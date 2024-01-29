@@ -8,7 +8,7 @@ s.freire@uniandes.edu.co [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.f
 *
 *
 
-Problema 1:
+Problema 1: 
 
 Problema 2:
 
