@@ -16,6 +16,6 @@ Problem 2: Recycable and reusable materials at the university   *Cristian Acuña
 
 Problem 3: Clothes in Bogota (Reuse)  *Luimarco*
 
-Problem 4: University marketplace/ bartering app *Samuel* *Martin*
+Problem 4: University marketplace/ bartering app *Samuel*, *Martin*
 
 **Tabla de contenido**
