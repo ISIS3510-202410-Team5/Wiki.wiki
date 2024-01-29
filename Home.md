@@ -1,6 +1,6 @@
 Team ZZ
 
-*  Cristian Acuña - cb.acuna@uniandes.edu.co - [LinkCristian](https://gitlab.virtual.uniandes.edu.co/cb.acuna)
+*  Cristian Acuña - cb.acuna@uniandes.edu.co - [LinkCristian](https://github.com/cracsi)
 *  Juan Felipe Garcia - jf.garciam1@uniandes.edu.co - [LinkFelipe](https://gitlab.virtual.uniandes.edu.co/jf.garciam1)
 *  Samuel Josue Freire -
 s.freire@uniandes.edu.co [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.freire)
