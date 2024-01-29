@@ -8,8 +8,12 @@ s.freire@uniandes.edu.co [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.f
 *
 *
 
-Problema 1: 
+Problem 1: Food waste in Bogota
 
-Problema 2:
+Problem 2: Recycable and reusable materials at the university  
+
+Problem 3: Clothes in Bogota (Reuse)  
+
+Problem 4: University marketplace/ bartering app
 
 **Tabla de contenido**
