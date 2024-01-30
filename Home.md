@@ -3,9 +3,9 @@ Team 5
 *  Cristian Acuña - cb.acuna@uniandes.edu.co - [LinkCristian](https://github.com/cracsi)
 *  Juan Felipe Garcia - jf.garciam1@uniandes.edu.co - [LinkFelipe](https://github.com/jf-garciam1)
 *  Samuel Josue Freire -
-s.freire@uniandes.edu.co [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.freire)
-* Martin Santiago Galván Castro - ms.galvan@uniandes.edu.co [LinkMartin](https://github.com/msgalvan1207)
-*  Rafael Santiago Bastos Russi - r.bastos@uniandes.edu.co [LinkSantiago](https://github.com/SantiagoBastoss)
+s.freire@uniandes.edu.co - [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.freire)
+* Martin Santiago Galván Castro - ms.galvan@uniandes.edu.co - [LinkMartin](https://github.com/msgalvan1207)
+*  Rafael Santiago Bastos Russi - r.bastos@uniandes.edu.co - [LinkSantiago](https://github.com/SantiagoBastoss)
 *  
 
 **Tabla de contenido**
