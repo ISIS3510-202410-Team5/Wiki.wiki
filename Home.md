@@ -13,15 +13,6 @@ s.freire@uniandes.edu.co [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.f
 1. Sprint 1
 
 * [[MS1]]
-* [[MS2]]  
-
-Problem 1: Food waste in Bogota *Juan*
-
-Problem 2: Recycable and reusable materials at the university   *Cristian Acuña*
-
-Problem 3: Clothes in Bogota (Reuse)  *Luimarco*
-
-Problem 4: University marketplace/ bartering app *Samuel*, *Martin*
-
+* [[MS2]]
 * [[MS3]]
 * [[MS4]]
