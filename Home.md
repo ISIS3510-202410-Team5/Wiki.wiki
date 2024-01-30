@@ -1,4 +1,4 @@
-Team 5
+# Team 5
 
 *  Cristian Acuña - cb.acuna@uniandes.edu.co - [LinkCristian](https://github.com/cracsi)
 *  Juan Felipe Garcia - jf.garciam1@uniandes.edu.co - [LinkFelipe](https://github.com/jf-garciam1)
@@ -10,7 +10,7 @@ s.freire@uniandes.edu.co - [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s
 
 **Tabla de contenido**
 
-1. Sprint 1
+# Sprint 1
 
 * [[MS1]]
 * [[MS2]]
