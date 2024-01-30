@@ -10,7 +10,7 @@ s.freire@uniandes.edu.co - [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s
 
 **Tabla de contenido**
 
-# Sprint 1
+# [[Sprint 1]]
 
 * [[MS1]]
 * [[MS2]]
