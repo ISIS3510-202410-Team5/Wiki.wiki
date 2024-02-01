@@ -6,6 +6,7 @@
 s.freire@uniandes.edu.co - [LinkSamuel](https://gitlab.virtual.uniandes.edu.co/s.freire)
 * Martin Santiago Galván Castro - ms.galvan@uniandes.edu.co - [LinkMartin](https://github.com/msgalvan1207)
 *  Rafael Santiago Bastos Russi - r.bastos@uniandes.edu.co - [LinkSantiago](https://github.com/SantiagoBastoss)
+* Luimarco Carrascal Diaz - lds.carrascal10@uniandes.edu.co - [LinkLuimarco](https://github.com/Luimarco98)
 
 # Sprint 1
 * [[MS1]]
