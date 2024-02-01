@@ -23,6 +23,11 @@ Problem 4: University marketplace/ bartering app
 **5. [Max 2 points] You should deliver at least 2 Journey maps following the
 observational methodologies described on O1.**
 
+Journey map: Recyclying food
+
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/198e96b4-e20f-46ab-877b-b1031bae2552)
+
+
 **6. [Max 1 points] Describe the performed brainstorming process (C2) and the
 solution(s)that came from it.**
 
