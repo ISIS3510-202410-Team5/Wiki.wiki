@@ -11,3 +11,16 @@ Problem 3: Clothes in Bogota (Reuse)
 Problem 4: University marketplace/ bartering app 
 
 **2. [Max 2 points] You have to deliver the interview structure used for each interview**
+
+**3. [Max 2 points] You have to deliver an interview summary.**
+
+**4. [Max 2 points] You have to identify 4 complete situations for each interview.**
+
+**5. [Max 2 points] You should deliver at least 2 Journey maps following the
+observational methodologies described on O1. **
+
+**6. [Max 1 points] Describe the performed brainstorming process (C2) and the
+solution(s)that came from it.**
+
+**7. [Max 1 points] Build one video of the solution prototype (blueprint) and describe it
+based on the brainstorming.**
