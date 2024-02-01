@@ -1,4 +1,4 @@
-# Team 5
+# Team 30
 
 *  Cristian Acuña - cb.acuna@uniandes.edu.co - [LinkCristian](https://github.com/cracsi)
 *  Juan Felipe Garcia - jf.garciam1@uniandes.edu.co - [LinkFelipe](https://github.com/jf-garciam1)
