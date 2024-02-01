@@ -14,6 +14,8 @@ Problem 4: University marketplace/ bartering app
 
 **3. [Max 2 points] You have to deliver an interview summary.**
 
+Cristian Acuña's Interview-Problematic:Recycable and reusable materials at the university 
+
 **4. [Max 2 points] You have to identify 4 complete situations for each interview.**
 
 **5. [Max 2 points] You should deliver at least 2 Journey maps following the
