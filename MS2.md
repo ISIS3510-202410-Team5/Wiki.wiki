@@ -16,7 +16,7 @@ Problem 4: University marketplace/ bartering app
 
 **4. [Max 2 points] You have to identify 4 complete situations for each interview.**
 
-**5. [Max 2 points] You should deliver at least 2 Journey maps following the
+** 5. [Max 2 points] You should deliver at least 2 Journey maps following the
 observational methodologies described on O1. **
 
 **6. [Max 1 points] Describe the performed brainstorming process (C2) and the
