@@ -12,6 +12,8 @@ Problem 4: University marketplace/ bartering app
 
 **2. [Max 2 points] You have to deliver the interview structure used for each interview**
 
+[[Interview Structure-Problematic: Recycable and reusable materials at the university ]]
+
 **3. [Max 2 points] You have to deliver an interview summary.**
 
 [[Cristian Acuña's Interview]]-Problematic: Recycable and reusable materials at the university 
