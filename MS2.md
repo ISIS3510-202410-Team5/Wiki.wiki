@@ -38,6 +38,10 @@ Journey map: Recyclying food
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/198e96b4-e20f-46ab-877b-b1031bae2552)
 
+Journey map: University marketplace
+
+[Taller 1_Historia de la vida en la tierra.pdf](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132567/Taller.1_Historia.de.la.vida.en.la.tierra.pdf)
+
 
 **6. [Max 1 points] Describe the performed brainstorming process (C2) and the
 solution(s)that came from it.**
