@@ -25,7 +25,7 @@ Problem 4: University marketplace/ bartering app
 
 [Juan Garcia Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Juan-Garcia-Interview)-Problematic: Recycling food
 
-[Luimarco interview] (https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Luimarco-interview)-Problematic: Clothes in Bogota (Reuse) 
+[Luimarco interview] (https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Luimarco-interview)  Clothes in Bogota (Reuse) 
 
 [Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
 
