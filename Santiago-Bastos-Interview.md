@@ -6,5 +6,16 @@ https://github.com/ISIS3510-202410-Team5/Wiki/assets/88841538/c06c2ad0-e6d1-47eb
 
 [Interview Structure](https://github.com/ISIS3510-202410-Team5/Wiki/files/14146216/interviewStrucure.docx)
 
+## Insights
+
+* The recycle culture is well-adopted by the majority of students. Then it is a problem that occurs outside of the university.
+* Although it is easier for students to just throw out all the trash, in some cases it is not done because they stay true to their principles.
+* There are some undergraduate programms that produce a higher amount of reusable materials. Then there should exist a campaign on which these students could exchange the materials.
+* The biggest challenges to face are: the time, the education and the consciousness. 
+* Because students carry with a moved life, sometimes they throw out the trash without considering the recycling information.
+* Not all students have the same level of consciousness when they start the university. Then this information could be teached by a CBU format.
+
+## 4 Situations
+
 
 
