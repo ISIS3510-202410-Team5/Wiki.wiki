@@ -40,7 +40,7 @@ Journey map: Recyclying food
 
 Journey map: University marketplace
 
-[UJM Actual_2024-01-30_23-27-12.pdf](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132575/UJM.Actual_2024-01-30_23-27-12.pdf)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/88785120/5b135345-da4b-4935-ab99-b47b85410184)
 
 
 **6. [Max 1 points] Describe the performed brainstorming process (C2) and the
