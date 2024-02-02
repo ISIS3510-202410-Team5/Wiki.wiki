@@ -3,6 +3,7 @@ En este espacio se encuentran las entrevistas, pregutnas, y situaciones de Marti
 # -Samuel Freire:
 https://youtu.be/1GaCqqDqx_Q
 ## --Entrevista:
-[Preguntas.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132544/Preguntas.docx)
+Clicando en el siguiente en
+[Questions.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14146424/Questions.docx)
 ## --Sitacuiones (Who/What/Why/How):
-[Situaciones.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132548/Situaciones.docx)
+[Situations.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14146426/Situations.docx)
