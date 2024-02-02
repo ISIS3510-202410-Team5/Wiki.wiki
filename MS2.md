@@ -40,7 +40,7 @@ Journey map: Recyclying food
 
 Journey map: University marketplace
 
-[Taller 1_Historia de la vida en la tierra.pdf](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132567/Taller.1_Historia.de.la.vida.en.la.tierra.pdf)
+[UJM Actual_2024-01-30_23-27-12.pdf](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132575/UJM.Actual_2024-01-30_23-27-12.pdf)
 
 
 **6. [Max 1 points] Describe the performed brainstorming process (C2) and the
