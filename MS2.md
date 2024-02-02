@@ -14,7 +14,8 @@ Problem 4: University marketplace/ bartering app
 
 [[Cristian Acuña's Interview ]]- Interview Structure - Problematic: Recycable and reusable materials at the university 
 
-[Juan Garcia Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Juan-Garcia-Interview)-Problematic:Recycling Food
+[Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
+
 
 **3. [Max 2 points] You have to deliver an interview summary.**
 
@@ -23,6 +24,8 @@ Problem 4: University marketplace/ bartering app
 [Juan Garcia Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Juan-Garcia-Interview)-Problematic: Recycling food
 
 [Luimarco interview] (https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Luimarco-interview)-Problematic: Clothes in Bogota (Reuse) 
+
+[Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
 
 **4. [Max 2 points] You have to identify 4 complete situations for each interview.**
 
