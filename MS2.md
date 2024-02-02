@@ -18,7 +18,9 @@ Problem 4: University marketplace/ bartering app
 
 [Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
 
-[[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university 
+[[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university  
+
+[[Martín Santiago Galván Castro Interview]] - Problematic: University MarketPlace and batering app
 
 
 **3. [Max 2 points] You have to deliver an interview summary.**
@@ -33,13 +35,17 @@ interviews summary
 
 [Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
 
-[[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university 
+[[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university  
+
+[[Martín Santiago Galván Castro Interview]] - Problematic: University MarketPlace and batering app
 
 
 
 **4. [Max 2 points] You have to identify 4 complete situations for each interview.**
 
-[[Cristian Acuña's Interview]]-Identified Situation
+[[Cristian Acuña's Interview]]-Identified Situation  
+
+[[Martín Santiago Galván Castro Interview]] - Identified Situations
 
 **5. [Max 2 points] You should deliver at least 2 Journey maps following the
 observational methodologies described on O1.**
@@ -54,7 +60,9 @@ Journey map: University marketplace
 
 
 **6. [Max 1 points] Describe the performed brainstorming process (C2) and the
-solution(s)that came from it.**
+solution(s)that came from it.**  
+In the following page, you can find more information about the proccess done during the brainstorming session.
+[[Brainstorming proccess]]
 
 **7. [Max 1 points] Build one video of the solution prototype (blueprint) and describe it
 based on the brainstorming.**
