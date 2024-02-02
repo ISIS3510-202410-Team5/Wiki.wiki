@@ -18,6 +18,8 @@ Problem 4: University marketplace/ bartering app
 
 [Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
 
+[[Santiago Bastos's Interview]] - Interview Structure - Problematic: Recycable and reusable materials at the university
+
 
 **3. [Max 2 points] You have to deliver an interview summary.**
 
