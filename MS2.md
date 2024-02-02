@@ -33,6 +33,10 @@ interviews summary
 
 [Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
 
+[[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university 
+
+
+
 **4. [Max 2 points] You have to identify 4 complete situations for each interview.**
 
 [[Cristian Acuña's Interview]]-Identified Situation
