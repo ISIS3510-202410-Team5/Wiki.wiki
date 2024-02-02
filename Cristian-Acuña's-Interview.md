@@ -2,8 +2,8 @@
 https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/4dd904b8-a32e-483c-832a-2249b94ca66a
 
 **Interview Structure**
-[interviewStrucure.docx]
-(https://github.com/ISIS3510-202410-Team5/Wiki/files/14132054/interviewStrucure.docx)
+
+[interview structure](https://github.com/ISIS3510-202410-Team5/Wiki/files/14132054/interviewStrucure.docx)
 
 
 **Notes taken during the interview**
