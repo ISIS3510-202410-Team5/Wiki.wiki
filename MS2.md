@@ -14,7 +14,7 @@ Problem 4: University marketplace/ bartering app
 
 [[Cristian Acuña's Interview ]]- Interview Structure - Problematic: Recycable and reusable materials at the university 
 
-[[Cristian Acuña's Interview ]]- Interview Structure - Problematic: Recycable and reusable materials at the university 
+[[Santiago Bastos Interview ]]- Interview Structure - Problematic: Recycable and reusable materials at the university 
 
 [Juan Garcia Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Juan-Garcia-Interview)-Problematic:Recycling Food
 
