@@ -11,4 +11,4 @@ https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/13ce8c18-f69d-4862
 ## Situations
 ***
 
-[Uploading Situations Juan Garcia.docx…]()
+[Situations Juan Garcia.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14145758/Situations.Juan.Garcia.docx)
