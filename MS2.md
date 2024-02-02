@@ -31,6 +31,8 @@ Problem 4: University marketplace/ bartering app
 
 **4. [Max 2 points] You have to identify 4 complete situations for each interview.**
 
+[[Cristian Acuña's Interview]]-Identified Solutions
+
 **5. [Max 2 points] You should deliver at least 2 Journey maps following the
 observational methodologies described on O1.**
 
