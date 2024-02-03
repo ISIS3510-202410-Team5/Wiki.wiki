@@ -4,7 +4,7 @@ https://github.com/ISIS3510-202410-Team5/Wiki/assets/60157403/6402268e-72c6-49de
 
 [Entrevista2.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14149538/Entrevista2.docx)
 
-Insights /n
+Insights
 
 
 Clothing Overload Challenge: Mrs. Estela faces the challenge of deciding what to wear daily due to the abundance of clothing in her wardrobe.
