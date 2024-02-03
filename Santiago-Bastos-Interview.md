@@ -15,7 +15,7 @@ https://github.com/ISIS3510-202410-Team5/Wiki/assets/88841538/c06c2ad0-e6d1-47eb
 * Because students carry with a moved life, sometimes they throw out the trash without considering the recycling information.
 * Not all students have the same level of consciousness when they start the university. Then this information could be teached by a CBU format.
 
-## 4 Situations
+## Situations
 
 | Situation | What?                                                                                  | How?                                                                                            | Why?                                                                                                                       | Who?                                                                                                          |
 |-----------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
