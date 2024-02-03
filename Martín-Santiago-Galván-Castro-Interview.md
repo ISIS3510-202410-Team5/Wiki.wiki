@@ -15,9 +15,10 @@ Due to this interview problem being the same as the one done by Samuel, the same
 
 ## Situations
 
-|Situation|What?|How?|Why?|Who?|
+|Situation|What?|How?|Why?|Who?|  
 |1|Students buy candy or stationary inside the university|They buy from the vendors, which are also students|Because they like to consume candy and need common items such as notebooks and pens| Students of careers that don't require specialized tools|
-|2|..|..|..|..|
-|3|..|..|..|..|
-|4|..|..|..|..|
+|--|--|--|--|--|
+|2|..|..|..|..|  
+|3|..|..|..|..|  
+|4|..|..|..|..|  
 
