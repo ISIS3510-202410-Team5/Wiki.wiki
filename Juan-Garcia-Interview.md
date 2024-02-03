@@ -6,6 +6,8 @@ https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/13ce8c18-f69d-4862
 ## Interview Structure
 ***
 
+### In the following link you can download the structure used for the interview, which includes the questions with their respective purposes, i.e., what was sought with this question.
+
 [Interview questions Juan Garcia.docx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14145256/Interview.questions.Juan.Garcia.docx)
 
 ## Insights
