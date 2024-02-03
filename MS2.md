@@ -72,5 +72,7 @@ solution(s)that came from it.**
 In the following page, you can find more information about the proccess done during the brainstorming session.
 [[Brainstorming proccess]]
 
-**7. [Max 1 points] Build one video of the solution prototype (blueprint) and describe it
-based on the brainstorming.**
+**7. [Max 1 points] Build one video of the solution prototype (blueprint) and describe it  
+
+In the following youtube link is a video explaining the solution to the problem: University MarketPlace and Batering app  
+[Problem Solution video](https://youtu.be/D4TSmOl-RCA)
