@@ -21,6 +21,7 @@ Problem 4: University marketplace/ bartering app
 [[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university  
 
 [[Martín Santiago Galván Castro Interview]] - Problematic: University MarketPlace and batering app
+[[Luimarco Interview]]
 
 
 **3. [Max 2 points] You have to deliver an interview summary.**
