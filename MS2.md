@@ -49,6 +49,8 @@ Problem 4: University marketplace/ bartering app
 
 [[Martín Santiago Galván Castro Interview]] - Identified Situations
 
+[Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Samuel-Freire-Interview-(marketplace-reuse-of-university-material))-Problematic:University marketplace
+
 **5. [Max 2 points] You should deliver at least 2 Journey maps following the
 observational methodologies described on O1.**
 
