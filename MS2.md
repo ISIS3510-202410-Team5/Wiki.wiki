@@ -53,6 +53,8 @@ Problem 4: University marketplace/ bartering app
 
 [Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Samuel-Freire-Interview-(marketplace-reuse-of-university-material))-Problematic:University marketplace
 
+[Luimarco's interview situations] https://github.com/ISIS3510-202410-Team5/Wiki/wiki/situations-Luimarco's-interview
+
 **5. [Max 2 points] You should deliver at least 2 Journey maps following the
 observational methodologies described on O1.**
 
