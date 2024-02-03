@@ -1,4 +1,4 @@
-En este espacio se encuentran las entrevistas, pregutnas, y situaciones de Martin Galvan y Samuel Freire:
+# In this space you will find interviews, questions, and situations of Martin Galvan and Samuel Freire:
 
 # -Samuel Freire:
 ### In the following link you can find the complete audio of the interview made by samuel freire for the problem of marketplace/reuse of university material. Where he interviewed the student Julio Peña, seventh semester of systems engineering.
