@@ -19,7 +19,7 @@ https://github.com/ISIS3510-202410-Team5/Wiki/assets/88841538/c06c2ad0-e6d1-47eb
 
 | Situation | What?                                                                                  | How?                                                                                            | Why?                                                                                                                       | Who?                                                                                                          |
 |-----------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| 1         | . |  |  |  |
+| 1         | An Architecture student has finished his project and a lot of material wasn't used.| He seems to be stressed, because he doesn't know what to do with all the resting material | There are not trashes near to him, and the professor probably didn't explain him how to get off the material. | Architecture student, probably 20 years old, unconsciousness regarding the materials disposal |
 | 2         |  |  |  | |
 | 3         | |  |  | |
 | 4         | | |  | |
