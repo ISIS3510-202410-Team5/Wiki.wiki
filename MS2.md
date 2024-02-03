@@ -25,7 +25,7 @@ Problem 4: University marketplace/ bartering app
 
 **3. [Max 2 points] You have to deliver an interview summary.**
 
-interviews summary
+[[Interviews Summary]] 
 
 [[Cristian Acuña's Interview]]-Problematic: Recycable and reusable materials at the university 
 
