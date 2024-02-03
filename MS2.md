@@ -33,7 +33,7 @@ Problem 4: University marketplace/ bartering app
 
 [Luimarco interview] (https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Luimarco-interview)  Clothes in Bogota (Reuse) 
 
-[Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/University-marketplace-problem-Interviews)-Problematic:University marketplace
+[Samuel Interview](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Samuel-Freire-Interview-(marketplace-reuse-of-university-material))-Problematic:University marketplace
 
 [[Santiago Bastos Interview ]] - Problematic: Recycable and reusable materials at the university  
 
