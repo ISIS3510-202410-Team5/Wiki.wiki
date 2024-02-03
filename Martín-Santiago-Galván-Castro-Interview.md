@@ -18,8 +18,8 @@ Due to this interview problem being the same as the one done by Samuel, the same
 |Situation|What?|How?|Why?|Who?|
 |--|--|--|--|--|
 |1|Students buy candy or stationary inside the university|They buy from the vendors, which are also students|Because they like to consume candy and need common items such as notebooks and pens| Students of careers that don't require specialized tools|
-|2|..|..|..|..|  
-|3|..|..|..|..|  
-|4|..|..|..|..|  
+|2|Students get access to academic resources needed to properly study in their courses|They access resources through university channels (library, net resources, etc..)|In order to carry out their studies|Students of careers that don't require specialized tools|  
+|3|When resources are not available through university channels, students wait rather than look for new options|By waiting for available resources|Searching for books and resources to buy through their own means, often results in more problems for the students|Students who are waiting for academic resources|  
+|4|Students that sell things inside campus|They sit down in places such as the 5th floor of LL building|They want or need to generate income to achive certain objectives|Studesnts interested in selling items|  
 
 
