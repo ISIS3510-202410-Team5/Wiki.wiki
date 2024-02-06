@@ -1,4 +1,3 @@
-MS3
 
 1. [Max 1 point] You must deliver a thorough explanation and evidence of your
 brainstorming process. You must describe your process and list the ideas derived
