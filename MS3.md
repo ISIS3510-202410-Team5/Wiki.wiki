@@ -12,9 +12,10 @@ you used one of the techniques taught in class.
 map should correspond to a different prospective user. You should answer each
 question from the template accordingly and relate it to the prospective users. You
 must use the template provided by the course.
-XY:
 
+In this Page you can find the empathy maps:
 
+[Empathy Maps](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Empathy-Maps)
 
 
 4.[Max 3 points] You must identify YX personas following the guidelines explained
