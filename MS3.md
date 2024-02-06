@@ -16,20 +16,12 @@ question from the template accordingly and relate it to the prospective users. Y
 must use the template provided by the course.
 XY:
 
-a. At least 5 empathy maps in total for the groups of 5 or 6
-
-b. At least 4 empathy maps in total for the groups of 4
-
-c. At least 3 empathy maps in total for the groups of 3
 
 4. [Max 3 points] You must identify YX personas following the guidelines explained
 in the C2 workshop. Describe each one of them. You must use the template
 provided by the course.
 YX:
 
-a. At least 3 personas in total for the groups of 6
-
-b. At least 2 personas in total for the groups of 5, 4 and 3
 
 5. [Max 3 points] You must provide a description of the solution for the problem that
 
