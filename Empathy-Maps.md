@@ -6,6 +6,15 @@ Note: The situation of this empathy map is buying headphones
 
 Link to the Mural: https://app.mural.co/t/universidaddelosandes7450/m/universidaddelosandes7450/1707246747985/c6aa760a71dc41a59cffccdd247f90d0e5ae5dfc?sender=ua59d7a4575b7e35b75c93108
 
+Expanded empathy map:
+
+Link to ppt:
+
+[Empathy map.pptx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14227780/Empathy.map.pptx)
+
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/dc13aa2f-93ed-4879-bb55-8186e458a750)
+
+
 ### Samuel Freire Empathy Map:
 
 Note: Systems engineering student who needs to buy a biochemistry book for a 6th semester elective and has money and time problems.
