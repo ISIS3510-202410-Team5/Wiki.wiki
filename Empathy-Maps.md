@@ -28,4 +28,10 @@ The situation is recycling materials
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/3a9e39c6-7f90-4d62-8974-437f859c6815)
 
-Link to the Mural: https://app.mural.co/t/empmaps6372/m/empmaps6372/1707255777279/a6b5ea7fe5dc55ca386f749f62c848a90974221c?sender=u66732b3077bbaabe21eb5934
+Link to the Mural: https://app.mural.co/t/empmaps6372/m/empmaps6372/1707255777279/a6b5ea7fe5dc55ca386f749f62c848a90974221c?sender=u66732b3077bbaabe21eb5934  
+  
+  
+### Martin's Empathy Map:
+![Untitled_2024-02-10_03-00-28](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/a78701e5-d06e-49b3-b71c-b325483c25a2)
+  
+Link to the Mural: https://app.mural.co/t/moviles6252/m/moviles6252/1707316942319/e526e3c7261113451e319d59dd4e5e772d43f663?sender=u846402558759a762d84f4714
