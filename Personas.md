@@ -22,3 +22,4 @@ The situation is a Persona that has a lot of materials that won't use anymore, f
 The situation for the persona is that a new student, in electrical engineering program and doesn't know what he needs.
 
 Link to de diagram: https://drive.google.com/file/d/1xSz_T1RFskJTl20uyq71XsLgr9_jzlbc/view?usp=sharing
+![Copy of persona](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/2285c48b-3e89-4eb1-a989-f7144d31e8dc)
