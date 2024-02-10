@@ -7,6 +7,7 @@ The selected concept aims to establish a physical space facilitating interperson
 Furthermore, new technologies can be put to use in this solution, such as the use of QR codes. With these codes, students that are interested in contacting others can acces their contact information with just their cellphones, by passing the need of saving the telephone numbers, having to write them down or memorazing them, in such a way that a student can pull his phone camera to access to this information easily.  
 Also, due to the boards being rather inexpensive in comparison to other tech based or organization leveled solutions, more than one board can be put in the campus, in such a way that each board can be focused to one type of item. For example, a board situated around the campus library could be dedicated to just books, while boards around labs could be focused around lab equipment such as coats and safety googles. 
 
+## Example of use
 Now, a simple description of the intended use of the board will be showcased through a step by step process:  
 
 * Student A has a book he doesn't use anymore and wishes to give away
