@@ -3,6 +3,7 @@ MS3:
 ### 1.
 [Max 1 point] You must deliver a thorough explanation and evidence of your brainstorming process. You must describe your process and list the ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class.
 
+Brainstorming,ideas and decision process:
 [Brainstorming and ideas](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Brainstorming-and-ideas)
 
 
