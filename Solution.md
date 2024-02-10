@@ -19,3 +19,11 @@ Now, a simple description of the intended use of the board will be showcased thr
 * Student A and Student B start talking to reach an agreement about the book that A is offering
 * Then, they can either reach an agreement, in which case Student A gives Student B his book to then retrieve the post it note in the board
 * Or they do not reach an agreement and continue the same activities before contacting each other. 
+  
+## Benefits:
+* It is inexpensive
+* Incentivices active participation of the community
+* Easier to mantain than tech based solutions  
+
+## Challenges
+As LuiMarco mentioned in the brainsormng session, tue privacy of students could be at risk if this solution is implemented. This is because there is no practical way to protect the contact information of students that put post its in the board, from malicious actors.
