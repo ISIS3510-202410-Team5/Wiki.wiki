@@ -8,7 +8,7 @@ Link to the Mural: https://app.mural.co/t/universidaddelosandes7450/m/universida
 
 Empathy Map, second version after correction using the class model
 
-Link to ppt:
+Link to pptx:
 
 [Empathy map.pptx](https://github.com/ISIS3510-202410-Team5/Wiki/files/14227780/Empathy.map.pptx)
 
