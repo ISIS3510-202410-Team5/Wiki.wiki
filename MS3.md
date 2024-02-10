@@ -39,3 +39,5 @@ YX:
 ### 5.
 [Max 3 points] You must provide a description of the solution for the problem that
 you have selected. You must explain in a general way how it would be solved.
+
+The idea selected was to create a space to generate a connection between people. This is expected to happen through what could be a cork board or an application that manages to unite both spaces. This is expected to generate certain reactions and actions for each type of person. First, it is expected that those people who want to check out or leave a book can publish or leave a message through a post on the digital board or a message on a channel. Then, for the case of the person who wants to use one of those resources, they can use the information in the message to contact the person. All this if you wanted to raise after a more digital solution, could be achieved on digital board or on a digital list, where the person who has a resource publishes his information and the resource, and others can select or click on that information to connect with the person of the resource, it could also be generated a direct channel with the owner, saving time connection.
