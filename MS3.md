@@ -18,6 +18,10 @@ First, we thought that, despite us trying to generate new ideas, we found oursel
 The second reason we chose the voting method was because we could compare why each of us voted for the diferent proposed solutions. In fact, in the document that works as proof of the work done, in the section "liked ideas", when voting for an idea, each member mentioned what they liked of the idea. We considered that this aproach could highlight certain aspects of the solutions that each other didn't consider. The reason why one member likes a solution could be completely diferent to other.    
 Also, something that we did that was not neccesary but that we considered could give us more insight about what is not possible or things possible problems is mention which ideas we didn't like after the ideation process. For example, Luimarco highlighted possible problems of privacy that could come up with the selected solution. This also gives us a heads up to possible challenges and barriers to implement such solutions.    
 Having explained all of this, compiling each of the votes done by the team, The most voted solution was Idea 5 with 4 votes. With ideas 1 and 8 as runner ups with 3 votes each. All other proposed solutions either got 1 or 0 votes. 
+
+Brainstorming,ideas and decision process:
+[Brainstorming and ideas](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Brainstorming-and-ideas)
+
 ### 3.
 [Max 2 points] You must deliver XY empathy maps. Remember that each empathy
 map should correspond to a different prospective user. You should answer each
