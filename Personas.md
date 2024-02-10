@@ -1,3 +1,4 @@
 Cristian's persona
 
-![Copy of persona map drawio](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/a22664d8-c9bd-4df9-9413-662f593e5382)
+![Copy of persona map drawio (1)](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/b5178513-827f-4c46-b1bb-27876c50d3a4)
+
