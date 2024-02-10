@@ -33,6 +33,8 @@ in the C2 workshop. Describe each one of them. You must use the template
 provided by the course.
 YX:
 
+[Personas]
+
 
 ### 5.
 [Max 3 points] You must provide a description of the solution for the problem that
