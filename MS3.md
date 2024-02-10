@@ -40,5 +40,4 @@ YX:
 [Max 3 points] You must provide a description of the solution for the problem that
 you have selected. You must explain in a general way how it would be solved.
 
-
-The selected concept aims to establish a physical space facilitating interpersonal connections through a more traditional approach, utilizing a cork board and post-it notes. This innovative proposal involves creating a cork board where users can leave messages written on post-it notes to communicate their intentions of sharing or acquiring resources, such as books. Users can stick a post-it with their contact information and details of the resource they are offering, enabling other interested parties to connect easily. Furthermore, this cork board can become a dynamic hub of exchange where users can search for and select relevant post-it notes according to their needs. The physical interaction with the post-it notes offers a tangible and visually intuitive experience for users, fostering direct communication and active engagement within the community. In summary, the cork board and post-it notes serve as a means to facilitate meaningful interactions among people, using an analog approach to encourage connection and resource exchange in a tangible and accessible manner.
+[[Solution]]
