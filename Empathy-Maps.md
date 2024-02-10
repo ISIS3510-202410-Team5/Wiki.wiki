@@ -24,7 +24,7 @@ Empathy Map, second version after correction using the class model
 
 ### Cristian's Empathy Map:
 
-The situation is recycling materials
+The situation is a market place/bertering app
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/3a9e39c6-7f90-4d62-8974-437f859c6815)
 
