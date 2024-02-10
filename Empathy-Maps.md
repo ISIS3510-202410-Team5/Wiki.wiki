@@ -6,7 +6,7 @@ Note: The situation of this empathy map is buying headphones
 
 Link to the Mural: https://app.mural.co/t/universidaddelosandes7450/m/universidaddelosandes7450/1707246747985/c6aa760a71dc41a59cffccdd247f90d0e5ae5dfc?sender=ua59d7a4575b7e35b75c93108
 
-Expanded empathy map:
+Empathy Map, second version after correction using the class model
 
 Link to ppt:
 
