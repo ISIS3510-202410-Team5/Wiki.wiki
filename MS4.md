@@ -14,6 +14,8 @@ problem.
 5. [Max 3 points] You have to deliver 10 business questions. It must have at
 least the specified number of questions per type as follows:
 
+[Bussines Question](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Bussines-Questions)
+
 6. [Max 1 points] You must provide a VD Map. It must display all the 10
 business questions (previously defined). The data sources used must be
 obtainable through the designed solution or must be publicly available.
