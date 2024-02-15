@@ -1,3 +1,6 @@
+In this page you can find the business questions that were developed for the app, they are organized by type, each question has its respective explanation of what is expected of the question and why it is considered to be of the type defined.
+
+
 # Type 1:
 
 ## Are there any recurring bugs or stability issues reported when users interact with the connect-vendor feature?
