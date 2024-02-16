@@ -23,6 +23,10 @@ S:A feature in a Marketplace where you can just give materials for free for stud
 
 | Problem | Alternatives | Solution |
 |---|---|---|
-| I have a class that ask me to buy a determined material, but I would like rather to get it for the specific time that I will use it, and then get rid of it. | To look for a friend who has already seen the class, and ask him to borrow me the material.<br><br>To buy the material and in the end of the semester try to contact a student that is going to see the class.<br><br>To buy the material and in the end of the semester to left it in a table where the one that needs it, can take it for free. | To buy the material and in the end of the semester to publish the used material in the app so that all the students interested can buy it. |
+| I have a class that ask me to buy a determined material, but I would like rather to get it for the specific time that I will use it, and then get rid of it. | To look for a friend who has already seen the class, and ask him to borrow me the material.<br><br>To buy the material and in the end of the semester try to contact a student that is going to see the class.<br><br>To buy the material and in the end of the semester to leave it in a table where the one that needs it, can take it for free. | To buy the material and in the end of the semester to publish the used material in the app so that all the students interested can buy it. |
 
 ### Problem 2
+
+| Problem | Alternatives | Solution |
+|---|---|---|
+| I need a book for my class but my father bought the wrong one. Now I have a book that I won't use and I don't have the money to buy the one that I need. | To go to the library and try to get a refund for the book.<br><br>To look for a student in the university that might need the book, and try to sell it to him.<br><br>To leave the book in my house, try to earn some money, and buy the one that I need. | To offer the book in the App so that the students that need it can buy it. |
