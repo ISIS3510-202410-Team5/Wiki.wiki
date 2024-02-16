@@ -52,7 +52,7 @@ Solution: Students can post objects they think could be useful for other stundet
 
 3
 
-Problem: Business that sell materials for classes could not have enough engagement with students and clients just by having their physical store
+Problem: Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store
 
 Alternative: They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.
 
