@@ -21,8 +21,8 @@ S:A feature in a Marketplace where you can just give materials for free for stud
 
 ### Problem 1
 
-| Problem                                                                                                                                                      | Alternatives                                                                                                                                                                                                                                                                                                                                      | Solution                                                                                                                                   |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| Problem | Alternatives | Solution |
+|---|---|---|
 | I have a class that ask me to buy a determined material, but I would like rather to get it for the specific time that I will use it, and then get rid of it. | To look for a friend who has already seen the class, and ask him to borrow me the material.<br><br>To buy the material and in the end of the semester try to contact a student that is going to see the class.<br><br>To buy the material and in the end of the semester to left it in a table where the one that needs it, can take it for free. | To buy the material and in the end of the semester to publish the used material in the app so that all the students interested can buy it. |
 
 ### Problem 2
