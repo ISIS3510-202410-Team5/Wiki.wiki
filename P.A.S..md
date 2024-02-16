@@ -29,4 +29,4 @@ S:A feature in a Marketplace where you can just give materials for free for stud
 
 | Problem | Alternatives | Solution |
 |---|---|---|
-| I need a book for my class but my father bought the wrong one. Now I have a book that I won't use and I don't have the money to buy the one that I need. | To go to the library and try to get a refund for the book.<br><br>To look for a student in the university that might need the book, and try to sell it to him.<br><br>To leave the book in my house, try to earn some money, and buy the one that I need. | To offer the book in the App so that the students that need it can buy it. |
+| I need a book for my class but my father bought the wrong one. Now I have a book that I won't use and I don't have the money to buy the one that I need. | To go to the library and try to get a refund for the book.<br><br>To look for a student in the university that might need the book, and try to sell it to him.<br><br>To leave the book in my house, try to earn some money, and buy the one that I need. | To offer the book in the Market Place with the tag "History Book" for example, so that the students that need it can buy it. |
