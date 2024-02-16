@@ -5,6 +5,8 @@ selected and the other for the proposed solution.
 persona) for the problem. An analytic persona is different from a
 perspective user.
 
+In this link page you can find the Analytic persona:
+
 [Analytic Persona](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Analytic-Persona)
 
 3. [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS)
@@ -19,10 +21,14 @@ problem.
 
 5. [Max 3 points] You have to deliver 10 business questions:
 
+In this link page you can find the busines questions:
+
 [Bussines Question](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Bussines-Questions)
 
 6. [Max 1 points] You must provide a VD Map. It must display all the 10
 business questions (previously defined).
+
+In this link page you can find the VD Map:
 
 [VD Map](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/VD-Map)
 
