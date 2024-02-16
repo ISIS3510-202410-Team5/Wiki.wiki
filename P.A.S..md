@@ -1,4 +1,4 @@
-## Juan Garcia PAS:
+Juan PAS:
 
 ### Problem 1:
 
