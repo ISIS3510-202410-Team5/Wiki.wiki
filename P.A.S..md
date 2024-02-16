@@ -19,13 +19,13 @@ S:A feature in a Marketplace where you can just give materials for free for stud
 
 ## Santiago's PAS
 
-### Problem 1
+### Problem 3
 
 | Problem | Alternatives | Solution |
 |---|---|---|
 | I have a class that ask me to buy a determined material, but I would like rather to get it for the specific time that I will use it, and then get rid of it. | To look for a friend who has already seen the class, and ask him to borrow me the material.<br><br>To buy the material and in the end of the semester try to contact a student that is going to see the class.<br><br>To buy the material and in the end of the semester to leave it in a table where the one that needs it, can take it for free. | To buy the material and in the end of the semester to publish the used material in the app so that all the students interested can buy it. |
 
-### Problem 2
+### Problem 4
 
 | Problem | Alternatives | Solution |
 |---|---|---|
@@ -34,7 +34,7 @@ S:A feature in a Marketplace where you can just give materials for free for stud
 
 ### Cristian's PAS:
 
-1 
+Problem 5 
 
 Problem: Design students have a lot of materials, devices, tools, and things that they acquired for classes but don't need anymore and these objects are taking up the student's space
 
@@ -42,7 +42,7 @@ Alternative: The students just throw away these objects that they don't need any
 
 Solution: Students can post these objects in the marketplace app so other students that might need the objetcts can see them so the students that posted in the app can get rid of the object.
 
-2
+Problem 6
 
 Problem:Design students have to spend a lo of money on materials, devices, tools and machines that they need to acquire in order to take advantage in the classes they are taking
 
@@ -50,7 +50,7 @@ Alternative: Students often priorize buying the objects they need for classes ra
 
 Solution: Students can post objects they think could be useful for other stundets and sell them so they get money to buy the objects they need for class.
 
-3
+Problem 7
 
 Problem: Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store
 
