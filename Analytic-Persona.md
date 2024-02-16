@@ -1,1 +1,1 @@
-## ### Analytic Persona
+## Analytic Persona
