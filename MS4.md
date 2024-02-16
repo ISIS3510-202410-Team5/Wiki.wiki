@@ -5,6 +5,8 @@ selected and the other for the proposed solution.
 persona) for the problem. An analytic persona is different from a
 perspective user.
 
+[Analytic Persona](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Analytic-Persona)
+
 3. [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS)
 diagram in your report. It must have at least YX PAS.
 
