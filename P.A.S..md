@@ -1,4 +1,4 @@
-### Juan PAS:
+## Juan PAS:
 
 ### Problem 1:
 
@@ -69,5 +69,21 @@
 
 | Problem | Alternatives | Solution |
 |---|---|---|
-|"Accessing essential academic resources is challenging, as the university's library often faces overcrowding, limited hours, and a lack of available materials."|Implement a digital library platform with a vast collection of e-books, research articles, and resources accessible to all students.<br> Advocate for extended library hours or the creation of satellite study spaces on campus.<br> Encourage the development of peer-to-peer resource sharing platforms to facilitate the exchange of study materials among students.|Establish a comprehensive, user-friendly digital library platform that integrates with the university's curriculum, provides 24/7 access to resources, and incorporates a collaborative space for students to share notes and study materials.|
+|"Accessing essential academic resources is challenging, as the university's library often faces overcrowding, limited hours, and a lack of available materials."|Implement a digital library platform with a vast collection of e-books, research articles, and resources accessible to all students.<br> Advocate for extended library hours or the creation of satellite study spaces on campus.<br> Encourage the development of peer-to-peer resource sharing platforms to facilitate the exchange of study materials among students.|Establish a comprehensive, user-friendly digital library platform that integrates with the university's curriculum, provides 24/7 access to resources, and incorporates a collaborative space for students to share notes and study materials.|  
+  
+
+## Martin's PAS
+
+### Problem 11:
+
+| Problem | Alternatives | Solution |
+|---|---|---|
+| "As an electrical engineering student. I don't know where to get the things needed for my career"| Look through the university channels what things I can get access to. <br> Ask other students where did they get their things and buy from the same place. <br> Buy from older students the things that they no longer need| First, by asking other students, make a list of possible things that are neccesary. From there, look which materials are free to accesss through the university, and the rest buy from older students in order to save some money|  
+
+### Problem 12:
+| Problem | Alternatives | Solution |
+|---|---|---|
+|""
+
+
 
