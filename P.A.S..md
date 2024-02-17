@@ -64,6 +64,7 @@ Alternatives:
 Explore shared housing arrangements with fellow students to split costs and increase affordability.
 Advocate for partnerships between the university and local housing providers to secure discounted rates for students.
 Establish a centralized platform where students can connect to coordinate housing options collectively.
+
 Solutions:
 Introduce a university-sponsored housing portal that curates affordable, student-friendly accommodations, offers resources for shared housing, and provides information on local housing assistance programs.
 
@@ -76,6 +77,7 @@ Alternatives:
 Create a carpooling network among students residing in the same neighborhoods to share commuting expenses.
 Collaborate with local ride-sharing services to negotiate discounted rates for students traveling to and from campus.
 Establish designated pick-up and drop-off points to optimize transportation routes and improve efficiency.
+
 Solutions:
 Implement a university-endorsed transportation app that facilitates student carpooling, integrates with local ride-sharing services, and provides real-time information on transportation options, helping students navigate their commutes more effectively.
 
@@ -88,6 +90,7 @@ Alternatives:
 Implement a digital library platform with a vast collection of e-books, research articles, and resources accessible to all students.
 Advocate for extended library hours or the creation of satellite study spaces on campus.
 Encourage the development of peer-to-peer resource sharing platforms to facilitate the exchange of study materials among students.
+
 Solutions:
 Establish a comprehensive, user-friendly digital library platform that integrates with the university's curriculum, provides 24/7 access to resources, and incorporates a collaborative space for students to share notes and study materials.
 
