@@ -27,31 +27,28 @@
 | I need a book for my class but my father bought the wrong one. Now I have a book that I won't use and I don't have the money to buy the one that I need. | To go to the library and try to get a refund for the book.<br><br>To look for a student in the university that might need the book, and try to sell it to him.<br><br>To leave the book in my house, try to earn some money, and buy the one that I need. | To offer the book in the Market Place with the tag "History Book" for example, so that the students that need it can buy it. |
 
 
-### Cristian's PAS:
+## Cristian's PAS:
 
-Problem 5 
+###Problem 5 
 
-Problem: Design students have a lot of materials, devices, tools, and things that they acquired for classes but don't need anymore and these objects are taking up the student's space
+| Problem | Alternatives | Solution |
+|---|---|---|
+|Design students have a lot of materials, devices, tools, and things that they acquired for classes but don't need anymore and these objects are taking up the student's space|The students just throw away these objects that they don't need anymore. Also they can try to sell or give the objects to their friends or classmates they know they will see the class in the future and they might use them. |Students can post these objects in the marketplace app so other students that might need the objetcts can see them so the students that posted in the app can get rid of the object.|
 
-Alternative: The students just throw away these objects that they don't need anymore. Also they can try to sell or give the objects to their friends or classmates they know they will see the class in the future and they might use them. 
 
-Solution: Students can post these objects in the marketplace app so other students that might need the objetcts can see them so the students that posted in the app can get rid of the object.
+### Problem 6  
 
-Problem 6
+| Problem | Alternatives | Solution |
+|---|---|---|
+|Design students have to spend a lo of money on materials, devices, tools and machines that they need to acquire in order to take advantage in the classes they are taking|Students often priorize buying the objects they need for classes rather than spending money in entretainment activities students often spend money in, such as partying, going out, or shopping clothes. Students can also decide no to acquire the objects they need and face the consequences of not taking full advantage of the classes because they don't have the required materials.|Students can post objects they think could be useful for other stundets and sell them so they get money to buy the objects they need for class.|
 
-Problem:Design students have to spend a lo of money on materials, devices, tools and machines that they need to acquire in order to take advantage in the classes they are taking
 
-Alternative: Students often priorize buying the objects they need for classes rather than spending money in entretainment activities students often spend money in, such as partying, going out, or shopping clothes. Students can also decide no to acquire the objects they need and face the consequences of not taking full advantage of the classes because they don't have the required materials.
+### Problem 7  
 
-Solution: Students can post objects they think could be useful for other stundets and sell them so they get money to buy the objects they need for class.
+| Problem | Alternatives | Solution |
+|---|---|---|
+|Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store|They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.|These business could sell their products through the marketplace app and target more students and possible clients than they could just by having a physical store.
 
-Problem 7
-
-Problem: Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store
-
-Alternative: They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.
-
-Solution: These business could sell their products through the marketplace app and target more students and possible clients than they could just by having a physical store.
 
 ### Luimarco PAS:
 
