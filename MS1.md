@@ -7,9 +7,9 @@ MS1
 
 **Subgroup 2 Dart**
 
-* App name: Toughest
+* App name: OpenReads
 
-* App link: https://github.com/MDSADABWASIM/Toughest
+* App link: https://github.com/mateusz-bak/openreads
 
 
 
