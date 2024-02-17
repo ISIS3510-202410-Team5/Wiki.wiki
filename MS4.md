@@ -18,7 +18,7 @@ In this link page you can find the PAS:
 [P.A.S.](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/P.A.S.)
 
 4. [Max 3 points] You have to provide a Context Canvas for the selected
-problem. 
+problem.  
 [[Context Canvas]]
 
 5. [Max 3 points] You have to deliver 10 business questions:
