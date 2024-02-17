@@ -12,14 +12,6 @@
 |---|---|---
 |”I want to get rid of the materials I have from every semester since I entered the university, they take too much space at my home but I don’t know what to do with them”|”I give the materials to people that I’ve met from semesters behind me, but I still have lots of materials in my home.”|A feature in a Marketplace where you can just give materials for free for students of other semesters that may bee searching for this materials. This can help students from advanced semesters to just get rid off materials without having to take the process to sell used materials if they don’t want to. |
 
-
-P:”I want to get rid of the materials I have from every semester since I entered the university, they take too much space at my home but I don’t know what to do with them”
-
-A:”I give the materials to people that I’ve met from semesters behind me, but I still have lots of materials in my home.”
-
-S:A feature in a Marketplace where you can just give materials for free for students of other semesters that may bee searching for this materials. This can help students from advanced semesters to just get rid off materials without having to take the process to sell used materials if they don’t want to. 
-
-
 ## Santiago's PAS
 
 ### Problem 3
