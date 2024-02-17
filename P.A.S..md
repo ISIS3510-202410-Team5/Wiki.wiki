@@ -73,8 +73,6 @@ Establish designated pick-up and drop-off points to optimize transportation rout
 
 | Problem | Alternatives | Solution |
 |---|---|---|
-
-
 |"Accessing essential academic resources is challenging, as the university's library often faces overcrowding, limited hours, and a lack of available materials."|Implement a digital library platform with a vast collection of e-books, research articles, and resources accessible to all students.  
 Advocate for extended library hours or the creation of satellite study spaces on campus.  
 Encourage the development of peer-to-peer resource sharing platforms to facilitate the exchange of study materials among students.|Establish a comprehensive, user-friendly digital library platform that integrates with the university's curriculum, provides 24/7 access to resources, and incorporates a collaborative space for students to share notes and study materials.|
