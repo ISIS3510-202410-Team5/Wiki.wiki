@@ -7,7 +7,5 @@
 **Subgroup 2 Dart**
 
 * App name: OpenReads
-
-* App report: [Appreport.pdf](https://github.com/ISIS3510-202410-Team5/Wiki/files/14317767/Appreport.pdf)
-
 * App link: https://github.com/mateusz-bak/openreads
+* App report: [Appreport.pdf](https://github.com/ISIS3510-202410-Team5/Wiki/files/14317767/Appreport.pdf)
