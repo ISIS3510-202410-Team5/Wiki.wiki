@@ -19,6 +19,7 @@ In this link page you can find the PAS:
 
 4. [Max 3 points] You have to provide a Context Canvas for the selected
 problem. 
+[[Context Canvas]]
 
 5. [Max 3 points] You have to deliver 10 business questions:
 
