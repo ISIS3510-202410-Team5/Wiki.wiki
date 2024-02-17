@@ -4,4 +4,3 @@
 
 Original link [Context Canvas link](https://drive.google.com/file/d/144TIfwCY4dcAJ0dsFDohI_AQiuWHaw-K/view?usp=sharing)
 
-![context canvas drawio](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/fd9d7971-15d3-45f2-aeb2-3aeffb74087f)
