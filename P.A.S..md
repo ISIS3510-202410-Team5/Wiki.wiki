@@ -83,7 +83,7 @@
 ### Problem 12:
 | Problem | Alternatives | Solution |
 |---|---|---|
-|""
+|"I, as a student, need a book for an advanced course. Said book is quite pricey, and the university doesn't have it neither physical or digital. The book is so obscure is difficult to find it online throught unconventional means"| Ask the profesor to give alternative study material. <br> Talk with older students to know more about the book and get it if possible| Ask both older students if they would be interested in selling or renting the book, and with the teacher to reach an agreement 
 
 
 
