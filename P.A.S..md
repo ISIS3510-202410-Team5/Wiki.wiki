@@ -52,3 +52,21 @@ Problem: Businesses that sell materials for classes could not have enough engage
 Alternative: They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.
 
 Solution: These business could sell their products through the marketplace app and target more students and possible clients than they could just by having a physical store.
+
+### Luimarco PAS:
+
+### Problem 8:
+
+| Problem | Alternatives | Solution |
+|---|---|---|
+|"I struggle to find affordable accommodation near campus, and the existing options are either too expensive or lack essential amenities."| Explore shared housing arrangements with fellow students to split costs and increase affordability.
+Advocate for partnerships between the university and local housing providers to secure discounted rates for students.
+Establish a centralized platform where students can connect to coordinate housing options collectively.|Introduce a university-sponsored housing portal that curates affordable, student-friendly accommodations, offers resources for shared housing, and provides information on local housing assistance programs.|
+
+### Problem 9:
+
+| Problem | Alternatives | Solution |
+|---|---|---
+|” Finding reliable transportation to and from campus is a constant challenge, especially for students living in areas with limited public transport options.”|”Create a carpooling network among students residing in the same neighborhoods to share commuting expenses.
+Collaborate with local ride-sharing services to negotiate discounted rates for students traveling to and from campus.
+Establish designated pick-up and drop-off points to optimize transportation routes and improve efficiency.”|mplement a university-endorsed transportation app that facilitates student carpooling, integrates with local ride-sharing services, and provides real-time information on transportation options, helping students navigate their commutes more effectively. |
