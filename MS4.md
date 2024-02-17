@@ -1,5 +1,5 @@
 1. [Max 0 points] You have to write two short descriptions, one for the problem
-selected and the other for the proposed solution. 
+selected and the other for the proposed solution.  
 [[short problem and solution description]]
 
 2. [Max 1 points] You have to add 1 extra persona (It must be an analytics
