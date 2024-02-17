@@ -50,44 +50,32 @@
 |Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store|They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.|These business could sell their products through the marketplace app and target more students and possible clients than they could just by having a physical store.
 
 
-### Luimarco PAS:
+## Luimarco PAS:
 
 ### Problem 8:
 
-Problem:
-"I struggle to find affordable accommodation near campus, and the existing options are either too expensive or lack essential amenities."
-
-Alternatives:
-Explore shared housing arrangements with fellow students to split costs and increase affordability.
+| Problem | Alternatives | Solution |
+|---|---|---|
+|"I struggle to find affordable accommodation near campus, and the existing options are either too expensive or lack essential amenities."|Explore shared housing arrangements with fellow students to split costs and increase affordability.  
 Advocate for partnerships between the university and local housing providers to secure discounted rates for students.
-Establish a centralized platform where students can connect to coordinate housing options collectively.
-
-Solutions:
-Introduce a university-sponsored housing portal that curates affordable, student-friendly accommodations, offers resources for shared housing, and provides information on local housing assistance programs.
+Establish a centralized platform where students can connect to coordinate housing options collectively.|Introduce a university-sponsored housing portal that curates affordable, student-friendly accommodations, offers resources for shared housing, and provides information on local housing assistance programs.|
 
 ### Problem 9:
 
-Problem:
-"Finding reliable transportation to and from campus is a constant challenge, especially for students living in areas with limited public transport options."
-
-Alternatives:
-Create a carpooling network among students residing in the same neighborhoods to share commuting expenses.
+| Problem | Alternatives | Solution |
+|---|---|---|
+|"Finding reliable transportation to and from campus is a constant challenge, especially for students living in areas with limited public transport options."|Create a carpooling network among students residing in the same neighborhoods to share commuting expenses.  
 Collaborate with local ride-sharing services to negotiate discounted rates for students traveling to and from campus.
-Establish designated pick-up and drop-off points to optimize transportation routes and improve efficiency.
+Establish designated pick-up and drop-off points to optimize transportation routes and improve efficiency.| Implement a university-endorsed transportation app that facilitates student carpooling, integrates with local ride-sharing services, and provides real-time information on transportation options, helping students navigate their commutes more effectively.| 
 
-Solutions:
-Implement a university-endorsed transportation app that facilitates student carpooling, integrates with local ride-sharing services, and provides real-time information on transportation options, helping students navigate their commutes more effectively.
 
 ### Problem 10:
 
-Problem:
-"Accessing essential academic resources is challenging, as the university's library often faces overcrowding, limited hours, and a lack of available materials."
+| Problem | Alternatives | Solution |
+|---|---|---|
 
-Alternatives:
-Implement a digital library platform with a vast collection of e-books, research articles, and resources accessible to all students.
-Advocate for extended library hours or the creation of satellite study spaces on campus.
-Encourage the development of peer-to-peer resource sharing platforms to facilitate the exchange of study materials among students.
 
-Solutions:
-Establish a comprehensive, user-friendly digital library platform that integrates with the university's curriculum, provides 24/7 access to resources, and incorporates a collaborative space for students to share notes and study materials.
+|"Accessing essential academic resources is challenging, as the university's library often faces overcrowding, limited hours, and a lack of available materials."|Implement a digital library platform with a vast collection of e-books, research articles, and resources accessible to all students.  
+Advocate for extended library hours or the creation of satellite study spaces on campus.  
+Encourage the development of peer-to-peer resource sharing platforms to facilitate the exchange of study materials among students.|Establish a comprehensive, user-friendly digital library platform that integrates with the university's curriculum, provides 24/7 access to resources, and incorporates a collaborative space for students to share notes and study materials.|
 
