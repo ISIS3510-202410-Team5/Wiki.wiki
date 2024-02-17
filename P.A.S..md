@@ -2,6 +2,10 @@
 
 ### Problem 1:
 
+| Problem | Alternatives | Solution |
+|---|---|---|
+|"I need a safe way to buy materials for my last 4 semesters on the university"| "I am buying the materials at malls that are really expensive, sometimes I buy them at locals but the places aren’t the safest."|A marketplace were you can buy used materials from students of his  university, then you can guarantee that you buy directly from other student which can be safer.|
+
 P: "I need a safe way to buy materials for my last 4 semesters on the university"
 
 A: "I am buying the materials at malls that are really expensive, sometimes I buy them at locals but the places aren’t the safest."
