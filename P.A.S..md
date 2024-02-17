@@ -66,7 +66,7 @@ Establish a centralized platform where students can connect to coordinate housin
 ### Problem 9:
 
 | Problem | Alternatives | Solution |
-|---|---|---
+|---|---|---|
 |” Finding reliable transportation to and from campus is a constant challenge, especially for students living in areas with limited public transport options.”|”Create a carpooling network among students residing in the same neighborhoods to share commuting expenses.
 Collaborate with local ride-sharing services to negotiate discounted rates for students traveling to and from campus.
 Establish designated pick-up and drop-off points to optimize transportation routes and improve efficiency.”|mplement a university-endorsed transportation app that facilitates student carpooling, integrates with local ride-sharing services, and provides real-time information on transportation options, helping students navigate their commutes more effectively. |
