@@ -29,7 +29,9 @@ The value proposal of the app is that it gives a space where, students that have
 |"I, as a student, need a book for an advanced course. Said book is quite pricey, and the university doesn't have it neither physical or digital. The book is so obscure is difficult to find it online throught unconventional means"|Ask the profesor to give alternative study material.<br>Talk with older students to know more about the book and get it if posible|First, ask the profesor for alternative study materials, just in case. Then, search in the app if the study materials are available. In case that it isn’t, connect with other electrical engineering students to get help or to buy the material they used. | 
 
 ## 3. Provide a Context Canvas for your solution. The context canvas must include all the content specified on MS3-O1 template.
-The context canvas can be seen in the following link: https://drive.google.com/file/d/1pWGgwzKzJiyB7ZUr-F_M1aPmTn0V6aS1/view?usp=sharing
+The context canvas can be seen in the following link: https://drive.google.com/file/d/1pWGgwzKzJiyB7ZUr-F_M1aPmTn0V6aS1/view?usp=sharing  
+![ContextCanvasCorregido](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/f010c106-8047-4710-a386-765894356576)
+
 
 ## 4. Describe 4 personas for your problem. 
 
