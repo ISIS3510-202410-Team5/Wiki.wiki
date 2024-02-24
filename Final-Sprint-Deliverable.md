@@ -11,7 +11,7 @@ The app has two main sources of revenue. The first one consists in commissions o
 ### Value proposal
 The value proposal of the app is that it gives a space where, students that have academic resources can connect with buyers that are assured to be interested in buying what he is offering. This way, waste is assured to be reduced. Furthermore, for students that want to buy academic resources for their classes, they find a marketspace specifically catered to their academic needs, meaning that they’ll get the books they need.  
 
-## Describe your problem with 12 PAS structure.  
+## 2. Describe your problem with 12 PAS structure.  
 
 | Problem | Alternatives | Solution |
 |---|---|---|
@@ -28,4 +28,8 @@ The value proposal of the app is that it gives a space where, students that have
 | "As an electrical engineering student. I don't know where to get the things needed for my career"|Look through the university channels what things I can get access to.<br>Ask other students where did they get their things and buy from the same place.<br>Buy from older students the things that they no longer need|Check the university channels for what he can get for free. Then, look in the app, electronic components and materials that are being sold by older students. If there are still doubts, connect with the older students through the app and ask them directly. |  
 |"I, as a student, need a book for an advanced course. Said book is quite pricey, and the university doesn't have it neither physical or digital. The book is so obscure is difficult to find it online throught unconventional means"|Ask the profesor to give alternative study material.<br>Talk with older students to know more about the book and get it if posible|First, ask the profesor for alternative study materials, just in case. Then, search in the app if the study materials are available. In case that it isn’t, connect with other electrical engineering students to get help or to buy the material they used. | 
 
+## 3. Provide a Context Canvas for your solution. The context canvas must include all the content specified on MS3-O1 template.
+
+## 4. Describe 4 personas for your problem. 
+[]
 
