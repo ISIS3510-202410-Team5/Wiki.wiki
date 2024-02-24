@@ -45,6 +45,15 @@ The personas can be seen in the following page: [[Personas‐Sprint1]]
 
 ## 8. Functional Scenarios  
 
+
+
+
+
+
+
+
+## 9. Quaility Scenarios  
+
 1.Battery died during uploading
 * Scenario name: Battery died during uploading
 * Quality attributes involved in the scenario: usability(Battery consumption). resilience
@@ -59,8 +68,48 @@ The personas can be seen in the following page: [[Personas‐Sprint1]]
 * Changes in the context (includes what the persona is doing): The user leaves his cell phone turned on and unlocked on the restaurant table, and someone steals it and tries to access the application.
 * System reaction to the changes in the context: The system to prevent this, each time the user exits the application must re-enter their credentials, if necessary, the biometric data of the cell phone can be used, but you must enter at least the password each time you close the application and reopen it.
 
+3. Phone losses connection to internet
+* Scenario name: Phone losses connection to internet
+* Quality attributes involved in the scenario: latency
+* App status and context: The user was scrolling through the list of published items
+* Changes in the context (includes what the persona is doing): The user walks in an elevator or an area out of Wi-Fi or internet coverage
+* System reaction to the changes in the context: The app notifies the user that they lost connection to internet, so they know why the app is not working correctly  
+
+4. The user has a condition that affects their ability to read such as: dyslexia
+* Scenario name: User has a hard time reading
+* Quality attributes involved in the scenario: usability
+* App status and context: The user was scrolling to the list of the items being sold in the app
+* Changes in the context (includes what the persona is doing): The user chooses an item they like and want to get more information about the item they could possibly buy, but they see all the information is written and they don’t like it because they have a hard time reading
+* System reaction to the changes in the context: The system shows an option where the user can listen to an audio message uploaded by the item seller giving the information in audio format so people that can’t or don’t want to read can listen to the information.  
+
+5. Memory use due to query result
+* Scenario Name: Memory use due to query result
+* Quality Attributes: Performance, Reliability
+* App status and context: The user queries the search functionality to find something, and the query returns 200 results
+* Changes in the context: The app receives the information of the 200 results in the marketplace and starts rendering them
+* System reaction: The app only renders the information of 50 results at a time.  
+
+6. Android app has corrected access to TalkBack
+* Scenario Name: Android app has corrected access to TalkBalk
+* Quality Attributes: Accessibility
+* App status and context: the user has visual impairment and is trying to access the features of the phone. TalkBack is activated in the phone.
+* Changes in the context: The user activates TalkBack function inside the app
+* System reaction: TalkBack effectively informs the user the elements present in the app and their positions on screen. 
+
+7. Quick Transaction Confirmation
+* Scenario Name: Quick Transaction Confirmation
+* Quality Attributes: Efficiency, User Satisfaction
+* App Status and Context: The user has just made a purchase.
+* Changes in the Context: The user wants instant confirmation of the successful transaction.
+* System Reaction: The app provides a real-time confirmation notification and email to the user, ensuring a quick and satisfying purchase experience.  
+
+8. Color Contrast Adjustment for Colorblind Users
+* Scenario Name: Color Contrast Adjustment for Colorblind Users
+* Quality Attributes: Accessibility, Usability
+* App Status and Context: The user is browsing the list of items for sale.
+* Changes in the Context: The colorblind user activates the color contrast adjustment option in the app settings.
+* System Reaction: The app dynamically adjusts colors and contrast to ensure information is clear and legible for colorblind users, enhancing accessibility.
 
 
-## 9. Quaility Scenarios
 
 
