@@ -157,6 +157,30 @@ A language and literature student has bought a rare book from a seller. He wants
 * Changes in the context (includes what the persona is doing): The user is trying to find the page where the refunds of the products take place, but it is very difficult due to the similarity of the buttons.
 * System reaction to the changes in the context: The app displays for the user the main pages to be used, and when he selects one, it is directly redirected to it. The user can also receive a notification from the app recommending him to enable a personalized UI which helps the user with the lack of color.
 
+11. Scenario Name: Offline Access to Book 
+
+*Quality Attributes: Reliability, Availability 
+
+*App Status and Context: The user is reading an e-book on the app. 
+
+*Changes in the Context: The user enters an area with no internet connectivity. 
+
+*System Reaction: The app allows offline access to the previously opened book, ensuring the user can continue reading seamlessly without an internet connection. 
+
+ 
+
+12. Scenario Name: In-app Language Translation 
+
+*Quality Attributes: Usability, Accessibility 
+
+*App Status and Context: The user is exploring a book in a foreign language. 
+
+*Changes in the Context: The user wants to understand the content in their preferred language. 
+
+*System Reaction: The app provides an in-app language translation feature, allowing the user to translate the book's content to their chosen language, enhancing usability and accessibility for a broader audience. 
+
+ 
+
 # Ethics Component:  
 
 The video containing the ethic component of the sprint is found in the following link:  
