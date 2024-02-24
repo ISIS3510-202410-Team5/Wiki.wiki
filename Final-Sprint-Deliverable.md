@@ -37,7 +37,9 @@ The context canvas can be seen in the following link: https://drive.google.com/f
 
 The personas can be seen in the following page: [[Personas‐Sprint1]]  
 
-## 5. Describe 4 empathy maps for your problem. 
+## 5. Describe 4 empathy maps for your problem.  
+
+The empathy maps are found in the following page: [Empathy Maps](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Empathy-Maps)
 
 ## 6. Provide a total of 14 business questions.  
 The business questions can be found in the following page:  [Bussines Question](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Bussines-Questions)
