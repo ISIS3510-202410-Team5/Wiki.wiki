@@ -40,6 +40,7 @@ The personas can be seen in the following page: [[Personas‐Sprint1]]
 ## 5. Describe 4 empathy maps for your problem. 
 
 ## 6. Provide a total of 14 business questions.  
+The business questions can be found in the following page:  [Bussines Question](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Bussines-Questions)
 
 ## 7. VD Map for solution
 
