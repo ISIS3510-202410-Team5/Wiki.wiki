@@ -47,7 +47,7 @@
 
 | Problem | Alternatives | Solution |
 |---|---|---|
-|Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store|They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.|These business could sell their products through the marketplace app and target more students and possible clients than they could just by having a physical store.
+|Businesses that sell materials for classes could not have enough engagement with students and clients just by having their physical store|They make marketing placing billboards on the street to attract new clients. They can also make offers or discounts to attract new clients.|These business could sell their products through the marketplace app and target more students and possible clients than they could just by having a physical store.|
 
 
 ## Luimarco PAS:
