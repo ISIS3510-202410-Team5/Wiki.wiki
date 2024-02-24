@@ -35,5 +35,32 @@ The context canvas can be seen in the following link: https://drive.google.com/f
 
 ## 4. Describe 4 personas for your problem. 
 
-The personas can be seen in the following page: [[Personas‐Sprint1]]
+The personas can be seen in the following page: [[Personas‐Sprint1]]  
+
+## 5. Describe 4 empathy maps for your problem. 
+
+## 6. Provide a total of 14 business questions.  
+
+## 7. VD Map for solution
+
+## 8. Functional Scenarios  
+
+1.Battery died during uploading
+* Scenario name: Battery died during uploading
+* Quality attributes involved in the scenario: usability(Battery consumption). resilience
+* App status and context: The app is uploading the publication made by the user
+* Changes in the context (includes what the persona is doing): She has in her cell phone the configuration that when its charge percentage reaches 15%, it shuts down, unintentionally she does not realize it and the cell phone shuts down given this configuration, and the app closes.
+* System reaction to the changes in the context: In order to preserve the charge, a local charge is performed, or it is always saved locally, and when the cell phone recovers its state, and the application is opened again, this charge should be completed.
+
+2. Security at the app
+* Scenario name: Attempted impersonation in the application
+* Quality attributes involved in the scenario: security, usability
+* App status and context: The user was reviewing the different books of university articles in the application.
+* Changes in the context (includes what the persona is doing): The user leaves his cell phone turned on and unlocked on the restaurant table, and someone steals it and tries to access the application.
+* System reaction to the changes in the context: The system to prevent this, each time the user exits the application must re-enter their credentials, if necessary, the biometric data of the cell phone can be used, but you must enter at least the password each time you close the application and reopen it.
+
+
+
+## 9. Quaility Scenarios
+
 
