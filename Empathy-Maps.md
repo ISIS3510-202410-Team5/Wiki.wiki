@@ -17,7 +17,10 @@ Link mural: https://app.mural.co/t/universidaddelosandes7450/m/universidaddelosa
 
 
 ### Luimarco's Empathy Map:
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/60157403/44aaf1e8-e8f9-43d2-8a37-638c29aae6ac)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/08f73833-c29c-4ca8-b1f0-a36095f1c06c)
+
+Link to the mural: https://app.mural.co/t/mmm8154/m/mmm8154/1707322821442/166f19cb5b94106c01fed43ae55d11ab165c78d1?sender=ua59d7a4575b7e35b75c93108
+
 
 ### Cristian's Empathy Map:
 
