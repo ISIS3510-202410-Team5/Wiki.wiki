@@ -183,7 +183,7 @@ A language and literature student has bought a rare book from a seller. He wants
 
 # Ethics Component:  
 
-The video containing the ethic component of the sprint is found in the following link:  
+The video containing the ethic component of the sprint is found in the following link:  https://youtu.be/wPQ38N6cYS8
 
 
 # Multiplier:
