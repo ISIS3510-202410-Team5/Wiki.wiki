@@ -47,12 +47,42 @@ The VD Map can be found in the following : [VD Map](https://github.com/ISIS3510-
 
 ## 8. Functional Scenarios  
 
+1. Searching for a book through the search bar system
+A First semester systems engineering student. He is looking for material from people in advanced semesters who have already seen the subject. He us doing this by using the search bar to make a query, by book title, that will show him new material or reused material. Because he needs the books to prepare for his mobile class next week.  
+2. Publishing a book using the camera option
+A Seventh semester systems engineering student. He is looking to selling a biology book, that he bought but never used. He does this by uploading a photo of the material, in this case the biology book, to his profile or as a publication so that someone who is interested can buy the book. He does this because he needs to sell the book, because he feels it is making room in his library.
+
+3. Looking for detailed information of an item the user wants to buy
+A Third semester design student. He finds an item he wants to buy. He taps on the image or name of the item displayed in the list of items published in the app. He does this because he wants to know all the details of the item to know of it satisfies his needs and know if he will buy it.
+
+4. Adding an item I want to buy to my shopping cart
+A second semester design student. She decides that she wants to buy an item. She presses the “buy” button on the detail of the item she wants to buy. She does this because she decided she wants to buy the item that she needs.
+
+5. Browsing the items in a part of the app
+As a first semester electrical engineering student. He’s looking for materials for his electrical engineering classes in the app. He does this by browsing the available things in the “electrical engineering” part of the marketplace. He does this because he doesn’t know what specific things to buy for his courses.
+
+6. Asking questions to the seller
+As a student that is interested in buying an item. He wants to ask questions to the seller about the product. He does this by initiating a chat with the seller. He does this to clear his doubts and questions about the product directly with the seller. 
+
+7. Product images
+A photography Student identifies a used camera he is interested in. He wants to know the conditions of the camera. He does this by opening the images the seller attached to the post of the used camera. He does this to make sure that the camera is in good condition so he can use it for his studies. 
+
+8. Profile settings
+A lawyer wants to change his profile description. He wants to change the career he studied and the semester he is on. He does this by opening his profile page and pressing the change button. He wants to make this change so when he sells his object people know the career the materials were used for.
 
 
+9. Unexpected product received
+There is a second semester economy student, who wants to return a book that he has bought in the app, because it is not in the condition he expected. Then he goes to “My products” page and clicks the product he wants to return. After this he clicks the return button and fills out the formulary required, so that in the end he can get the book he needs in the conditions he wants.
 
+10. Offered product is bought
+There is a Psychology student, whose book was recently bought by a user. Then, by clicking on the notification she received, she goes to “My Offered Products” page and to the description of the product that was sold. Finally, she removes the product by clicking the “remove product” button, so that the offer is not available for users anymore.
 
+11. Managing multiple items in the shopping cart 
+A fitness and nutrition student wants to buy various fitness equipment and books for his studies. He adds multiple items to his shopping cart by browsing through different categories and clicking the "Add to Cart" button for each item. He does this to streamline the purchasing process and proceed to checkout with all the items he needs.
 
-
+12. Tracking the delivery status
+A language and literature student has bought a rare book from a seller. He wants to keep track of the delivery status. He navigates to the "My Purchases" section, selects the specific order, and checks the delivery status. This helps him plan his study schedule around the estimated delivery date and ensures he receives the book on time.  
+  
 
 ## 9. Quaility Scenarios  
 
