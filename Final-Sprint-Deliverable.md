@@ -159,25 +159,25 @@ A language and literature student has bought a rare book from a seller. He wants
 
 11. Scenario Name: Offline Access to Book 
 
-*Quality Attributes: Reliability, Availability 
+* Quality Attributes: Reliability, Availability 
 
-*App Status and Context: The user is reading an e-book on the app. 
+* App Status and Context: The user is reading an e-book on the app. 
 
-*Changes in the Context: The user enters an area with no internet connectivity. 
+* Changes in the Context: The user enters an area with no internet connectivity. 
 
-*System Reaction: The app allows offline access to the previously opened book, ensuring the user can continue reading seamlessly without an internet connection. 
+* System Reaction: The app allows offline access to the previously opened book, ensuring the user can continue reading seamlessly without an internet connection. 
 
  
 
 12. Scenario Name: In-app Language Translation 
 
-*Quality Attributes: Usability, Accessibility 
+* Quality Attributes: Usability, Accessibility 
 
-*App Status and Context: The user is exploring a book in a foreign language. 
+* App Status and Context: The user is exploring a book in a foreign language. 
 
-*Changes in the Context: The user wants to understand the content in their preferred language. 
+* Changes in the Context: The user wants to understand the content in their preferred language. 
 
-*System Reaction: The app provides an in-app language translation feature, allowing the user to translate the book's content to their chosen language, enhancing usability and accessibility for a broader audience. 
+* System Reaction: The app provides an in-app language translation feature, allowing the user to translate the book's content to their chosen language, enhancing usability and accessibility for a broader audience. 
 
  
 
