@@ -8,17 +8,17 @@ s.freire@uniandes.edu.co - [LinkSamuel](https://github.com/samuelfreire03)
 *  Rafael Santiago Bastos Russi - r.bastos@uniandes.edu.co - [LinkSantiago](https://github.com/SantiagoBastoss)
 * Luimarco Carrascal Diaz - lds.carrascal10@uniandes.edu.co - [LinkLuimarco](https://github.com/Luimarco98)
 
-# Sprint 1
+## Sprint 1
 * [[MS1]]
 * [[MS2]]
 * [[MS3]]
 * [[MS4]]
 * [[App report]]
 * [[Final Sprint Deliverable]]
-# Sprint 2
+## Sprint 2
 
-# Sprint 3
+## Sprint 3
 
-# Sprint 4
+## Sprint 4
 
 
