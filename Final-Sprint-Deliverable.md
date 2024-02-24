@@ -43,6 +43,7 @@ The personas can be seen in the following page: [[Personas‐Sprint1]]
 The business questions can be found in the following page:  [Bussines Question](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Bussines-Questions)
 
 ## 7. VD Map for solution
+The VD Map can be found in the following : [VD Map](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/VD-Map)
 
 ## 8. Functional Scenarios  
 
@@ -109,7 +110,22 @@ The business questions can be found in the following page:  [Bussines Question](
 * Quality Attributes: Accessibility, Usability
 * App Status and Context: The user is browsing the list of items for sale.
 * Changes in the Context: The colorblind user activates the color contrast adjustment option in the app settings.
-* System Reaction: The app dynamically adjusts colors and contrast to ensure information is clear and legible for colorblind users, enhancing accessibility.
+* System Reaction: The app dynamically adjusts colors and contrast to ensure information is clear and legible for colorblind users, enhancing accessibility.  
+
+9. The search server gets collapsed.
+* Scenario name: Server collapse.
+* Quality attributes involved in the scenario: Latency, availability.
+* App status and context: The user was searching for a lot of products at the same time, applying different search filters.
+* Changes in the context (includes what the persona is doing): The user saw a product on the internet and now wants to buy it but doesn’t remember the name nor die branch.
+* System reaction to the changes in the context: The app shows a variety of products similar to the one that the user is trying to find.
+
+10. The user has a problem in differentiating the colors.
+* Scenario name: Colors differentiation.
+* Quality attributes involved in the scenario: Usability
+* App status and context: The user has opened the app for the first time and finds out that all the components in the UI look very similar.
+* Changes in the context (includes what the persona is doing): The user is trying to find the page where the refunds of the products take place, but it is very difficult due to the similarity of the buttons.
+* System reaction to the changes in the context: The app displays for the user the main pages to be used, and when he selects one, it is directly redirected to it. The user can also receive a notification from the app recommending him to enable a personalized UI which helps the user with the lack of color.
+
 
 
 
