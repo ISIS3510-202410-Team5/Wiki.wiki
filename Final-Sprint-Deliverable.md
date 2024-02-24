@@ -184,7 +184,7 @@ The video containing the ethic component of the sprint is found in the following
 ## Santiago's Contributions:
 * Review of empathy map
 * Investigation to complete Context Canvas
-* 2 PAS, 2 QS and 2 FS  
+* 2 QS and 2 FS  
 
 ## Luimarco's Contributions:
 * Review of Personas
