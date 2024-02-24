@@ -155,6 +155,41 @@ A language and literature student has bought a rare book from a seller. He wants
 * Changes in the context (includes what the persona is doing): The user is trying to find the page where the refunds of the products take place, but it is very difficult due to the similarity of the buttons.
 * System reaction to the changes in the context: The app displays for the user the main pages to be used, and when he selects one, it is directly redirected to it. The user can also receive a notification from the app recommending him to enable a personalized UI which helps the user with the lack of color.
 
+# Ethics Component:  
+
+The video containing the ethic component of the sprint is found in the following link:  
+
+
+# Multiplier:
+
+## Cristian's Contribution:
+* Development of all the personas
+* Revisions of Context Canvas
+* 2 PAS, 2 QS and 2 FS  
+
+## Juan's Contributions:
+* Development of Empathy maps
+* 2 PAS, 2 QS and 2 FS  
+
+## Samuel's Contributions:
+* Development of business questions
+* Development of VD map
+* 2 PAS, 2 QS and 2 FS  
+
+## Martín's Contributions:
+* Development of Context Canvas
+* Ethic component video production
+* 2 PAS, 2 QS and 2 FS  
+
+## Santiago's Contributions:
+* Review of empathy map
+* Investigation to complete Context Canvas
+* 2 PAS, 2 QS and 2 FS  
+
+## Luimarco's Contributions:
+* Review of Personas
+* 3 PAS, 2 QS and 2 FS
+
 
 
 
