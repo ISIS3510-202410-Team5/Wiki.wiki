@@ -16,7 +16,7 @@ s.freire@uniandes.edu.co - [LinkSamuel](https://github.com/samuelfreire03)
 * [[App report]]
 * [[Final Sprint Deliverable]]
 ## Sprint 2
-
+* [[MS7]]
 ## Sprint 3
 
 ## Sprint 4
