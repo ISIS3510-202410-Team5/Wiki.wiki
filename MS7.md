@@ -4,7 +4,7 @@
 
 ## 2. [Max 20 points] - Mockups:
 
-Color Palette:
+I) Color Palette:
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/72e669a1-0595-40d3-928c-6280ce55f7c8)
 
@@ -15,6 +15,8 @@ The inclusion of #FF5958 and #FF6423, two warm and vibrant tones, injects energy
 #989EB1 acts as the balancer, a medium cool tone that complements both the warm colors and the dark one, bringing serenity and a touch of modernity. It would be used mainly for writing non-primary information or descriptions of articles in the app, creating a hierarchy between the colors #181316 and #989EB1.
 
 This palette has been balanced to offer a wide range of possibilities, from creating strong contrasts to harmonizing elements in a composition. Each color has been selected for its ability to work together or individually, providing flexibility for different applications and design styles.
+
+II)UI Views:
 
 ### **LOGIN**
 
