@@ -8,7 +8,7 @@
 
 #### **Kotlin**
 
-Link to the mockup views: 
+Link to the Login mockup views: 
 https://app.moqups.com/oX7AIhqos9i9ZOO0SYai5mtRdsiA7zKd/view/page/a880590a1
 
 Both Sign In and Sign Up Views:
