@@ -31,11 +31,11 @@ Both Sign In and Sign Up Views:
 
 Sign In:
 
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/3404f568-4c2b-4337-b9d5-58ead7ece8dd)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/a929471d-9a0b-4cce-ab08-234a7064ddb8)
 
 Sign Up:
 
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/bc682ead-9dd4-42d8-bf06-11dbac954e49)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/7d26ebfa-5472-4625-ad7f-7be27a1505c8)
 
 #### **Flutter**
 
