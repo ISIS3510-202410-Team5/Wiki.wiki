@@ -95,7 +95,12 @@ Item Detail (made by Samuel Freire):
 
 ### **CARRITO DETAIL**
 
-#### **Kotlin**
+#### **Kotlin**  
+Done by Martín Santiago Galván Castro  
+[Share link to  moqups app](https://app.moqups.com/tsslD5BcrDdiuyHPMtJZRji2zjK3nZYH/edit/page/a880590a1)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/26ffecca-ce08-4bbc-ad46-7a0f05606cd2)
+
+
 
 #### **Flutter**
 
