@@ -52,7 +52,7 @@ Sign up (made by Cristian Acuña)
 Made By Martín Santiago Galván Castro  
 [moqup app share link](https://app.moqups.com/tsslD5BcrDdiuyHPMtJZRji2zjK3nZYH/view/page/a880590a1)    
   
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/5a656be7-36fd-4911-af57-20c9cfe37d73)
+
 
 
 
@@ -99,8 +99,10 @@ Item Detail (made by Samuel Freire):
 
 #### **Kotlin**  
 Done by Martín Santiago Galván Castro  
-[Share link to  moqups app](https://app.moqups.com/tsslD5BcrDdiuyHPMtJZRji2zjK3nZYH/edit/page/a880590a1)
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/26ffecca-ce08-4bbc-ad46-7a0f05606cd2)
+[Share link to  moqups app](https://app.moqups.com/tsslD5BcrDdiuyHPMtJZRji2zjK3nZYH/edit/page/a880590a1)  
+  
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/5a656be7-36fd-4911-af57-20c9cfe37d73)
+
 
 
 
