@@ -152,8 +152,15 @@ The bottom navigational tab for kotlin is the following:
 In the center, a button with the logo of the application is found. This is the tab to the sell an item feauture of the app.  
 The other options in the navigational tab consist in home, messages, favourites and profile.
 
-On the other hand, the navigational tab 
+On the other hand, the navigational tab in flutter was designed in the following way:  
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/e84883fa-6e5d-473c-b7a3-8478b3da4c44)  
+The idea is more or less the same. Where the central button is to access the main feature of the app.
 
-## Icons:
+
+## Icons:  
+Each icon should be clear and it's meaning should be understood by a sincle glance. Considering this, the group decided that creating icons implies a lot of work, of which, none of the members have experience in. So, to not go wrong, we selected the Material Icons of Google. This lets us make us of Google vast experience in design and, considering that both android and flutter were created by Google, it made sense to use their Icon library.  
+
+More information about Google's Icons can be found here:  
+https://fonts.google.com/icons?icon.set=Material+Icons
 
 
