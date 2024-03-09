@@ -27,7 +27,7 @@ https://app.moqups.com/oX7AIhqos9i9ZOO0SYai5mtRdsiA7zKd/view/page/a880590a1
 
 Both Sign In and Sign Up Views:
 
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/69cbd0b3-dcd3-47e0-9270-ba5d74c2c160)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/0717c56f-9b32-4433-84a8-b435d33e38e6)
 
 Sign In:
 
