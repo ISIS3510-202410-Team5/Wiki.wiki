@@ -120,9 +120,9 @@ Done by Martín Santiago Galván Castro
 
 #### **Flutter**
 Done by Luimarco Carrascal Diaz 
-[Share link to moqups app](https://app.moqups.com/7k6lxj3WKVH7yx9oPo7zVmjtK44waj8z/edit/page/a880590a)
+[Share link to moqups app](https://app.moqups.com/7k6lxj3WKVH7yx9oPo7zVmjtK44waj8z/edit/page/a880590a1)
 
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/60157403/81d444f8-bbb9-40b7-89a1-b88aa4808420)
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/60157403/007a9097-c017-4613-b074-32081cadb272)
 
 
 ## III) Fonts(Juan Garcia):
