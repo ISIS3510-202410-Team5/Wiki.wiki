@@ -91,5 +91,8 @@ https://fonts.google.com/knowledge/glossary/sans_serif
 
 For the views, we had to choose a different font, which is Asap. This is because the page we used for developing the mockups did not have the Sans Serif font. Therefore, in this case, we used Asap as a substitute for Sans Serif. Asap and Sans Serif are related in the sense that Asap is a font belonging to the "Sans Serif" category so we thought these could be the best substitute for the moment and in the future we use Sans Seriff in the final views.
 
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/373eefaa-3c52-411c-97ec-b37cea70d907)
+https://fonts.google.com/specimen/Asap
+
 
 
