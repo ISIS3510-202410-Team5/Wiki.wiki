@@ -4,7 +4,7 @@
 
 ## 2. [Max 20 points] - Mockups:
 
-## I) Color Palette:
+## I) Color Palette(Juan Garcia):
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/72e669a1-0595-40d3-928c-6280ce55f7c8)
 
@@ -22,14 +22,14 @@ This palette has been balanced to offer a wide range of possibilities, from crea
 
 #### **Kotlin**
 
-Link to the Login mockup views: 
+Link to the Login mockup views(Juan Garcia): 
 https://app.moqups.com/oX7AIhqos9i9ZOO0SYai5mtRdsiA7zKd/view/page/a880590a1
 
-Sign In:
+Sign In(Juan Garcia):
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/a929471d-9a0b-4cce-ab08-234a7064ddb8)
 
-Sign Up:
+Sign Up(Juan Garcia):
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/7d26ebfa-5472-4625-ad7f-7be27a1505c8)
 
@@ -99,7 +99,7 @@ Item Detail (made by Samuel Freire):
 
 #### **Flutter**
 
-## III) Fonts:
+## III) Fonts(Juan Garcia):
 
 Main Font: Sans Serif
 
