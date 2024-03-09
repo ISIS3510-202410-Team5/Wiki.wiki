@@ -39,6 +39,8 @@ Sign Up:
 
 #### **Flutter**
 
+You can see the views in the following [link](https://www.figma.com/file/bcfqeVMRBbuiLHGy9djVbC/signinSignup?type=design&node-id=0%3A1&mode=design&t=WnadxgHwqvMbqExS-1)
+
 Sign in (made by Cristian Acuña)
 
 ![signin](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/4618d84e-08af-47b9-938d-ee1581d2f705)
