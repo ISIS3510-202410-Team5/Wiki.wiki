@@ -39,6 +39,14 @@ Sign Up:
 
 #### **Flutter**
 
+Sign in (made by Cristian Acuña)
+
+![signin](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/4618d84e-08af-47b9-938d-ee1581d2f705)
+
+Sign up (made by Cristian Acuña)
+
+![sihnup](https://github.com/ISIS3510-202410-Team5/Wiki/assets/98497136/0bbef0df-a3ef-4998-873f-646a55e0d24c)
+
 
 ### **HOME**
 
