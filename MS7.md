@@ -59,7 +59,7 @@ Sign up (made by Cristian Acuña)
 
 You can see the views in the following [link](https://app.moqups.com/NN6UwSv5DaloHu5aMktP90B0NnBgr4yI/view/page/a880590a1)
 
-Search Item:
+Search Item (made by Samuel Freire):
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/88785120/29c82ce0-b7de-4d73-abd5-c5f7050e19b2)
 
@@ -78,7 +78,7 @@ Search Item:
 
 You can see the views in the following [link](https://app.moqups.com/NN6UwSv5DaloHu5aMktP90B0NnBgr4yI/view/page/a880590a1)
 
-Item Detail:
+Item Detail (made by Samuel Freire):
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/88785120/b77ac841-6e16-406d-9aa6-2e7ada09ab88)
 
