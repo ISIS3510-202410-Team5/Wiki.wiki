@@ -25,10 +25,6 @@ This palette has been balanced to offer a wide range of possibilities, from crea
 Link to the Login mockup views: 
 https://app.moqups.com/oX7AIhqos9i9ZOO0SYai5mtRdsiA7zKd/view/page/a880590a1
 
-Both Sign In and Sign Up Views:
-
-![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/0717c56f-9b32-4433-84a8-b435d33e38e6)
-
 Sign In:
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/a929471d-9a0b-4cce-ab08-234a7064ddb8)
@@ -61,6 +57,13 @@ Sign up (made by Cristian Acuña)
 
 #### **Kotlin**
 
+You can see the views in the following [link](https://app.moqups.com/NN6UwSv5DaloHu5aMktP90B0NnBgr4yI/view/page/a880590a1)
+
+Search Item:
+
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/88785120/29c82ce0-b7de-4d73-abd5-c5f7050e19b2)
+
+
 #### **Flutter**
 
 * Link: https://app.moqups.com/FxR13DhrBM6TyASHVXpj7WkbPnMvCFmw/view/page/a880590a1
@@ -72,6 +75,12 @@ Sign up (made by Cristian Acuña)
 ### **ITEM DETAIL**
 
 #### **Kotlin**
+
+You can see the views in the following [link](https://app.moqups.com/NN6UwSv5DaloHu5aMktP90B0NnBgr4yI/view/page/a880590a1)
+
+Item Detail:
+
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/88785120/b77ac841-6e16-406d-9aa6-2e7ada09ab88)
 
 #### **Flutter**
 * Link: https://app.moqups.com/FxR13DhrBM6TyASHVXpj7WkbPnMvCFmw/view/page/a880590a1
