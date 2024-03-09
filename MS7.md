@@ -4,7 +4,7 @@
 
 ## 2. [Max 20 points] - Mockups:
 
-I) Color Palette:
+## I) Color Palette:
 
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/72e669a1-0595-40d3-928c-6280ce55f7c8)
 
@@ -16,7 +16,7 @@ The inclusion of #FF5958 and #FF6423, two warm and vibrant tones, injects energy
 
 This palette has been balanced to offer a wide range of possibilities, from creating strong contrasts to harmonizing elements in a composition. Each color has been selected for its ability to work together or individually, providing flexibility for different applications and design styles.
 
-II)UI Views:
+## II)UI Views:
 
 ### **LOGIN**
 
@@ -76,7 +76,7 @@ Sign Up:
 
 #### **Flutter**
 
-III) Fonts:
+## III) Fonts:
 
 Main Font: Sans Serif
 
