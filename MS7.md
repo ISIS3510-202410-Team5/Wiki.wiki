@@ -94,5 +94,8 @@ For the views, we had to choose a different font, which is Asap. This is because
 ![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/373eefaa-3c52-411c-97ec-b37cea70d907)
 https://fonts.google.com/specimen/Asap
 
+## Navigational Patterns:
+
+## Icons:
 
 
