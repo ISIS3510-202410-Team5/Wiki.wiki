@@ -50,11 +50,11 @@ Sign up (made by Cristian Acuña)
 
 #### **Kotlin**  
 Made By Martín Santiago Galván Castro  
-[moqup app share link](https://app.moqups.com/tsslD5BcrDdiuyHPMtJZRji2zjK3nZYH/view/page/a880590a1)    
+[moqup app share link](https://app.moqups.com/tsslD5BcrDdiuyHPMtJZRji2zjK3nZYH/view/page/a880590a1)  
   
-
-
-
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/68025328-c0ef-46a5-9343-863e27d660ad)
+    
+  
 
 #### **Flutter**
 
