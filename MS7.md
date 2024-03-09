@@ -75,3 +75,21 @@ Sign Up:
 #### **Kotlin**
 
 #### **Flutter**
+
+III) Fonts:
+
+Main Font: Sans Serif
+
+Choosing a Sans Serif font for a marketplace offers clear advantages. Firstly, its readability on devices of various sizes enhances user experience, a crucial aspect for customers to navigate and read product descriptions effortlessly. Moreover, the versatility of Sans Serif fonts allows them to adapt well to different contents, from headlines to small text, ensuring visual consistency across the platform.
+
+The modern and clean aesthetic of Sans Serif fonts contributes to a contemporary brand image, essential in the competitive digital environment. These fonts are also excellent for responsive design, maintaining their readability across different devices, a key factor for an accessible marketplace. Lastly, their neutrality ensures they don't distract from the products, facilitating a better shopping experience.
+
+In summary, a Sans Serif font not only improves the usability and aesthetics of a marketplace but also supports its business objectives by making navigation and information comprehension more accessible to all users.
+
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/850c998a-e20a-469c-a8d9-b46d16706fb2)
+https://fonts.google.com/knowledge/glossary/sans_serif
+
+For the views, we had to choose a different font, which is Asap. This is because the page we used for developing the mockups did not have the Sans Serif font. Therefore, in this case, we used Asap as a substitute for Sans Serif. Asap and Sans Serif are related in the sense that Asap is a font belonging to the "Sans Serif" category so we thought these could be the best substitute for the moment and in the future we use Sans Seriff in the final views.
+
+
+
