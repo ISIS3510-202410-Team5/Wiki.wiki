@@ -144,6 +144,15 @@ For the views, we had to choose a different font, which is Asap. This is because
 https://fonts.google.com/specimen/Asap
 
 ## Navigational Patterns:
+The main navigational pattern used in the views consists on bottom navigation. Both kotlin and Flutter views use it. The group decided that the best way to navigate through the different menus inside the app because it allows the user to navigate through all the app using only their thumbs, this navigation method requires little effort and provides easy access to specific sections inside the app.
+
+The bottom navigational tab for kotlin is the following:
+![image](https://github.com/ISIS3510-202410-Team5/Wiki/assets/85647232/59473625-2946-4e9a-8a09-f239278d87f9)  
+
+In the center, a button with the logo of the application is found. This is the tab to the sell an item feauture of the app.  
+The other options in the navigational tab consist in home, messages, favourites and profile.
+
+On the other hand, the navigational tab 
 
 ## Icons:
 
