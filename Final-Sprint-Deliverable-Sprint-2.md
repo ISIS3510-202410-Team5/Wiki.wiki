@@ -3,11 +3,11 @@
 ## 1. Business Questions  
 The business questions implemented in this sprint are the following
 ### BQ1 Show available products to buy near the user
-Type: Type 2 
+Type: Type 2  
 Justification: This is a type 2 question, because the user searches in the app for products available. In turn, the system should query products arround the user and then, update the content of Product List view to show said available products.  
 
 ### BQ2 Show other students that have found resources in the app
-Type: Type 2
+Type: Type 2  
 Justification: This is shown to the user with the objective of giving a sense of security. To assure the user that, just like N number of students have solved their academic resource problem, the user will find what they need for their study.
   
 ## 2. Analytics Pipeline Design  
