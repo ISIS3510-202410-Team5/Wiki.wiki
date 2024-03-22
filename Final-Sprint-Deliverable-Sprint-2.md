@@ -14,7 +14,7 @@ Justification: This is shown to the user with the objective of giving a sense of
 Description and diagrams of Analytics Pipeline  
   
 ## 3. Architectural Design of the app  
-Since there are two subgroups that make the same app with diferent technologies, the next section is going to be devices that are going to be used.  
+Since there are two subgroups that make the same app with diferent technologies, the next section is going to separated by devices that are going to be used by the group.  
 ### Kotlin Group  
 Explanation  
   
