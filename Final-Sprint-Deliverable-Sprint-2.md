@@ -2,9 +2,13 @@
 
 ## 1. Business Questions  
 The business questions implemented in this sprint are the following
-### BQ1  
-Type:  
-Justification:  
+### BQ1 Show available products to buy near the user
+Type: Type 2 
+Justification: This is a type 2 question, because the user searches in the app for products available. In turn, the system should query products arround the user and then, update the content of Product List view to show said available products.  
+
+### BQ2 Show other students that have found resources in the app
+Type: Type 2
+Justification: This is shown to the user with the objective of giving a sense of security. To assure the user that, just like N number of students have solved their academic resource problem, the user will find what they need for their study.
   
 ## 2. Analytics Pipeline Design  
 Description and diagrams of Analytics Pipeline  
@@ -18,7 +22,16 @@ Explanation
 Explanation  
   
 ## 4. List of Implemented features  
-The list of implemented features is the following:
+The list of implemented features is the following:  
+
+### Kotlin  
+* Navigation between screens
+* Login 
+* Signup
+* Access Firebase Firestore to get available products around you
+* Use of Accelerometer sensors to navigate from the Home screen to Publish screen
+* Use of light sensor to detect when a photo is too dark to be taken.
+
   
 # Group Competences:
 
@@ -33,7 +46,11 @@ The video containing the ethics component of the sprint is found in the followin
 ### Samuel´s Contributions:
 * Thing
 ### Martín´s Contributions:
-* Thing
+* Implementation of Home, ShoppingCart, and Publish views/screens
+* Implementation of a feature that access sensor (Shake the device from home to navigate to Publish view)
+* Implementation of a type 2 BQ
+* Implementation of navigation logic
+* 
 ### Santiago´s Contributions:
 * Thing
 ### Luimarco´s Contributions:
