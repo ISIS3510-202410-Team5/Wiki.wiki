@@ -50,6 +50,7 @@ The list of implemented features is the following:
 ### Flutter  
 * Navigation between screens
 * Login 
+* Sign up
 * Search between products.
 * To display the most trending products.
 * Access Firebase Firestore to get available products around you
