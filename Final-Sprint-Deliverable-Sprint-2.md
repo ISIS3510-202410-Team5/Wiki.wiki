@@ -3,6 +3,7 @@
 ## 1. Business Questions  
 The business questions implemented in this sprint are the following
 ### BQ1 Show available products to buy near the user
+"¿What are the closest products to a specific location?"
 Type: Type 2  
 Justification: This is a type 2 question, because the user searches in the app for products available. In turn, the system should query products arround the user and then, update the content of Product List view to show said available products.  
 
