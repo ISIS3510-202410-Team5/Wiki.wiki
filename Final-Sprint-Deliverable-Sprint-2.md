@@ -63,16 +63,14 @@ The list of implemented features is the following:
 The video containing the ethics component of the sprint is found in the following link:  https://youtu.be/ehbnWCXVu3g  
 ## Contribution Declaration:  
 ### Cristian´s Contributions:
-* Thing  
+* 
 ### Juan´s Contributions:
-* Thing
 * Implementation of Login, Sign Up and take a picture views.
 * Implementation of a Light sensor (Used Before the function take a picture,CAS)
 * Implementation of a Authentication
 * Implementation of Camera Sensor
 
 ### Samuel´s Contributions:
-* Thing
 * Implementation of list of products.
 * Implementation of a smart feature(filter using the gps):
 * Implementation of all the firestore and use of the database(firestore) kotlin
@@ -84,7 +82,6 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of a feature that access sensor (Shake the device from home to navigate to Publish view)
 * Implementation of a type 2 BQ
 * Implementation of navigation logic
-* 
 ### Santiago´s Contributions:
 * Implementation of Home, Search, and DetailProduct views/screens.
 * Implementation of a type 2 BQ.
@@ -92,4 +89,3 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of a feature that access sensor (Shake the device from any view to navigate to Publish view)
 
 ### Luimarco´s Contributions:
-* Thing
