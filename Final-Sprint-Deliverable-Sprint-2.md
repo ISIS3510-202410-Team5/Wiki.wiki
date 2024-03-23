@@ -11,7 +11,9 @@ Type: Type 2
 Justification: This is shown to the user with the objective of giving a sense of security. To assure the user that, just like N number of students have solved their academic resource problem, the user will find what they need for their study.
   
 ## 2. Analytics Pipeline Design  
-Description and diagrams of Analytics Pipeline  
+Description and diagrams of Analytics Pipeline, Access to this page:
+
+[Analytic Pipeline Design](https://github.com/ISIS3510-202410-Team5/Wiki/wiki/Analytic-Pipeline-Design)
   
 ## 3. Architectural Design of the app  
 Since there are two subgroups that make the same app with diferent technologies, the next section is going to separated by devices that are going to be used by the group.  
