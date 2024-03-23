@@ -91,6 +91,6 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of a type 2 BQ.
 * Implementation of navigation logic.
 * Implementation of a feature that access sensor (Shake the device from any view to navigate to Publish view)
-* Implementation of camera feature un publish view
+* Implementation of camera feature in publish view
 
 ### Luimarco´s Contributions:
