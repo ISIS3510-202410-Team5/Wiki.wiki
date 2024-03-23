@@ -18,8 +18,9 @@ Type: Type 2
 Justification: By enabling users to capture photos within the app, it enhances the user experience by streamlining the process of adding visual content. This feature simplifies the task for users, allowing them to seamlessly incorporate images into their interactions within the app.
 
 ### BQ4 Show the most trending products to the user
-"¿What are the most trending products in the app?"
+
 Type: Type 2  
+
 Justification: This is a type 2 question, because the user can see the products that most of the students in the university are buying. This can be useful for the user, as he can access the needed resource faster.
   
 ## 2. Analytics Pipeline Design  
