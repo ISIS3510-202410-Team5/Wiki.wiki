@@ -63,7 +63,7 @@ The list of implemented features is the following:
 The video containing the ethics component of the sprint is found in the following link:  https://youtu.be/ehbnWCXVu3g  
 ## Contribution Declaration:  
 ### Cristian´s Contributions:
-* Login Screen in flutter
+* Login and register views in flutter
 * User authentication in flutter
 * FireStore database connection in flutter
 
