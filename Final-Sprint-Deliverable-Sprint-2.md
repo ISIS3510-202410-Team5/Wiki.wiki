@@ -56,6 +56,7 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of all the firestore and use of the database(firestore) kotlin
 * Implementation of Location Sensor
 * Creation of the database
+* Definition and explanation of design pattern
 ### Martín´s Contributions:
 * Implementation of Home, ShoppingCart, and Publish views/screens
 * Implementation of a feature that access sensor (Shake the device from home to navigate to Publish view)
