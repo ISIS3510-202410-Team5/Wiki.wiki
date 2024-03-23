@@ -14,8 +14,7 @@ La autenticación de usuarios es un componente crucial en el Analytics pipeline,
 
 # Diagrama:
 
-![Pipeline drawio](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/1813a7a6-e698-4eb4-9b66-bc9c2bc2b71a)
-
+![Pipeline drawio (1)](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/345d524c-e31c-4949-8241-57144997311a)
 
 
 
