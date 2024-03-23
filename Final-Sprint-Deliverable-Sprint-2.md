@@ -45,7 +45,7 @@ The video containing the ethics component of the sprint is found in the followin
 ### Juan´s Contributions:
 * Thing
 * Implementation of Login, Sign Up and take a picture views.
-* Implementation of a Light sensor (Used Before the function take a picture)
+* Implementation of a Light sensor (Used Before the function take a picture,CAS)
 * Implementation of a Authentication
 * Implementation of Camera Sensor
 
