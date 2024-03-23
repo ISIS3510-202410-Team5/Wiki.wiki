@@ -36,7 +36,7 @@ The list of implemented features is the following:
 # Group Competences:
 
 ## Ethics Component:
-The video containing the ethics component of the sprint is found in the following link:  
+The video containing the ethics component of the sprint is found in the following link:  https://youtu.be/__rldBW2TmI
   
 ## Contribution Declaration:  
 ### Cristian´s Contributions:
