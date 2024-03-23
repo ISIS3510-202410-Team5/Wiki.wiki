@@ -65,6 +65,7 @@ The video containing the ethics component of the sprint is found in the followin
 ### Cristian´s Contributions:
 * Login Screen in flutter
 * User authentication in flutter
+* FireStore database connection in flutter
 
 ### Juan´s Contributions:
 * Implementation of Login, Sign Up and take a picture views.
