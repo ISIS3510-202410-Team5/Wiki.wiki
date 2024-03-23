@@ -54,7 +54,7 @@ The list of implemented features is the following:
 * Search between products.
 * To display the most trending products.
 * Access Firebase Firestore to get available products around you
-* The use of Accelerometer sensors through the ShakeDetector Plugin, to navigate from the any screen to the Publish screen.
+* The use of Accelerometer sensors through the ShakeDetector Plugin, to navigate from any screen to the Publish screen.
 
   
 # Group Competences:
