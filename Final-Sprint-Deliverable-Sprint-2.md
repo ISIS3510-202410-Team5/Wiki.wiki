@@ -10,6 +10,12 @@ Justification: This is a type 2 question, because the user searches in the app f
 ### BQ2 Show other students that have found resources in the app
 Type: Type 2  
 Justification: This is shown to the user with the objective of giving a sense of security. To assure the user that, just like N number of students have solved their academic resource problem, the user will find what they need for their study.
+
+### BQ3: Enhanced User Experience through In-App Photo Capture
+
+Type: Type 2
+
+Justification: By enabling users to capture photos within the app, it enhances the user experience by streamlining the process of adding visual content. This feature simplifies the task for users, allowing them to seamlessly incorporate images into their interactions within the app.
   
 ## 2. Analytics Pipeline Design  
 Description and diagrams of Analytics Pipeline, Access to this page:
