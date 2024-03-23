@@ -19,4 +19,4 @@ The most important are the LoginModel, that contains logic of authentication; Pr
 ShoppingCart is implemented as a Singleton to ensure that all the app uses the same shopping cart. Especifically, the product logic and ShoppingCart viewModel consume this one resource, and access to it should be simultaneous through all the app. On the other side, a "User" model is included. This is here just to retrieve and hold the information of analytics about users using the marketplace app.
 
 ### DataAccess  
-
+This layers is comprised mainly of Repository or Auth objects. This are the connection between the app and the databases needed to operate the applicationl.
