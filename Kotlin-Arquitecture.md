@@ -20,3 +20,18 @@ ShoppingCart is implemented as a Singleton to ensure that all the app uses the s
 
 ### DataAccess  
 This layers is comprised mainly of Repository or Auth objects. This are the connection between the app and the databases needed to operate the applicationl.
+
+## Design Pattern
+
+### DTO
+In order to manage the data coming from the database, it was necessary to use the DTO design pattern. This design pattern, briefly, is a design pattern that allows to format data coming from outside or from a source. This is to be able to be manipulated much easier and with consistency with the data types. In this case, this pattern was used to format the data coming from the firebase database products. This was done through the product class, where it is a data class, where the structure of the products that is necessary to manage it later.
+
+### DAO
+Then, another design pattern used was the DAO. This design pattern is closely linked to the one mentioned before. In this sense, this design pattern represents a class that manages the object CRUD. This means that this class will implement methods to create, delete, update, and obtain data from a database of that object. In this project, a product class was created that allowed us to obtain the list of products from the database. In this sense, it can also be considered a repository pattern, however, as only one method of obtaining the lists was implemented, the rest was not implemented. However, it is considered to be isolating the methods to interact with the database. 
+
+### MVVM
+Another design pattern that was used, and also already mentioned according to the architecture, was the MVVM pattern. In this case, this pattern allows a decoupled structure, with respect to the viewmodel view, where the logic and the view are separated, and above all, it is looking for an asynchronous structure with respect to the communication of the view and the viewmodel view. In this case, this pattern was designed in the project to be able to perform several tasks, within the different views. An example of this pattern was in everything related to the connection with the database. In this case, a product list view was created, then a product list view-model was created, then a logic was created to obtain data. In this case, the model-view allows the device to constantly listen to the database so that when it changes in the view, a change occurs and it updates itself. This model allows to have a constant communication with the database, so that it updates itself automatically.
+
+### Singleton
+Then, another design pattern on the class side was the singleton design pattern. This pattern allows having a single class throughout the entire application, this for where it is needed and not using resources unnecessarily. In this project, this pattern was developed in two objects. The first one was the database connection. This so that there is only a single connection throughout the application so that everyone consumes from it and the device only uses resources for that one. Then, another class designed in this way was the class that gets the connection to the location service. This, especially as it was only used for one function in the application. This helps so that if more functions are required in the future, only a single option and connection is used for the location service.        
+
