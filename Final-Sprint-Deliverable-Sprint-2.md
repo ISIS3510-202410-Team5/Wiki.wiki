@@ -63,7 +63,9 @@ The list of implemented features is the following:
 The video containing the ethics component of the sprint is found in the following link:  https://youtu.be/ehbnWCXVu3g  
 ## Contribution Declaration:  
 ### Cristian´s Contributions:
-* 
+* Login Screen in flutter
+* User authentication in flutter
+
 ### Juan´s Contributions:
 * Implementation of Login, Sign Up and take a picture views.
 * Implementation of a Light sensor (Used Before the function take a picture,CAS)
