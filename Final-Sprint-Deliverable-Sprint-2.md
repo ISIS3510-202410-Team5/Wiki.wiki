@@ -16,6 +16,11 @@ Justification: This is shown to the user with the objective of giving a sense of
 Type: Type 2
 
 Justification: By enabling users to capture photos within the app, it enhances the user experience by streamlining the process of adding visual content. This feature simplifies the task for users, allowing them to seamlessly incorporate images into their interactions within the app.
+
+### BQ4 Show the most trending products to the user
+"¿What are the most trending products in the app?"
+Type: Type 2  
+Justification: This is a type 2 question, because the user can see the products that most of the students in the university are buying. This can be useful for the user, as he can access the needed resource faster.
   
 ## 2. Analytics Pipeline Design  
 Description and diagrams of Analytics Pipeline, Access to this page:
@@ -40,6 +45,14 @@ The list of implemented features is the following:
 * Access Firebase Firestore to get available products around you
 * Use of Accelerometer sensors to navigate from the Home screen to Publish screen
 * Use of light sensor to detect when a photo is too dark to be taken.
+
+### Flutter  
+* Navigation between screens
+* Login 
+* Search between products
+* To display the most trending products
+* Access Firebase Firestore to get available products around you
+* Use of Accelerometer sensors to navigate from the Home screen to Publish screen
 
   
 # Group Competences:
@@ -71,6 +84,8 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of navigation logic
 * 
 ### Santiago´s Contributions:
-* Thing
+* Implementation of Home, Search, and DetailProduct views/screens.
+* Implementation of a type 2 BQ.
+* Implementation of navigation logic.
 ### Luimarco´s Contributions:
 * Thing
