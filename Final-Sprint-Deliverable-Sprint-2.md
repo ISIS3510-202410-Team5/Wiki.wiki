@@ -50,10 +50,10 @@ The list of implemented features is the following:
 ### Flutter  
 * Navigation between screens
 * Login 
-* Search between products
-* To display the most trending products
+* Search between products.
+* To display the most trending products.
 * Access Firebase Firestore to get available products around you
-* Use of Accelerometer sensors to navigate from the Home screen to Publish screen
+* The use of Accelerometer sensors through the ShakeDetector Plugin, to navigate from the any screen to the Publish screen.
 
   
 # Group Competences:
@@ -88,5 +88,7 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of Home, Search, and DetailProduct views/screens.
 * Implementation of a type 2 BQ.
 * Implementation of navigation logic.
+* Implementation of a feature that access sensor (Shake the device from any view to navigate to Publish view)
+
 ### Luimarco´s Contributions:
 * Thing
