@@ -34,7 +34,7 @@ Since there are two subgroups that make the same app with diferent technologies,
 [[Kotlin Arquitecture]]
   
 ### Flutter Group  
-Explanation  
+[[Flutter Arquitecture]]
   
 ## 4. List of Implemented features  
 The list of implemented features is the following:  
