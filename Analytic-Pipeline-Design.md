@@ -11,3 +11,10 @@ La autenticación de usuarios es un componente crucial en el Analytics pipeline,
 -Enriquecimiento de Datos: La información del perfil del usuario autenticado, como el correo electrónico o el proveedor de identidad, puede enriquecer los datos analíticos, permitiendo una segmentación y análisis más detallados.
 
 -Almacenamiento y Análisis: Los datos de los usuarios autenticados, junto con sus acciones dentro de la aplicación, se almacenan y analizan para entender mejor el comportamiento del usuario, mejorar la experiencia del usuario, y personalizar las interacciones con la app.
+
+# Diagrama:
+
+![Pipeline drawio](https://github.com/ISIS3510-202410-Team5/Wiki/assets/78151198/1813a7a6-e698-4eb4-9b66-bc9c2bc2b71a)
+
+
+
