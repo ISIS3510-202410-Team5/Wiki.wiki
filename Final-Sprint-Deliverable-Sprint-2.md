@@ -95,4 +95,4 @@ The video containing the ethics component of the sprint is found in the followin
 * Implementation of camera feature in publish view
 
 ### Luimarco´s Contributions:
-* Implementation of the the Car View
+* Implementation of the Car View
