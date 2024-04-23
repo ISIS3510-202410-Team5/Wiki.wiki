@@ -19,6 +19,7 @@ s.freire@uniandes.edu.co - [LinkSamuel](https://github.com/samuelfreire03)
 * [[MS7]]
 * [[Final Sprint Deliverable Sprint 2]]
 ## Sprint 3
+* [[Final Sprint Deliverable Sprint 3]]
 
 ## Sprint 4
 
