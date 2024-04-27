@@ -32,7 +32,8 @@ Within these views, actually the main functionality that in the case of both is 
 * Persistence of shoppingCart
 * Protection of Login, Signup, Home, Search Products, ShoppingCart, PublishProduct screens
 * Persistence of shoppingcart contents
-* Able to buy shoppingCart
+* Able to buy contents of shoppingCart
+* Cache for images using glide
 
 ### Specify what are your BQs for this sprint.
 
