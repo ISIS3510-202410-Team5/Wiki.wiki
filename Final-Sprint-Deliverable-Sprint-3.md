@@ -46,7 +46,24 @@ The video can be found on the following link:
 * smth
 
 ### Samuel's contributions:
-* smth
+
+-Creation of the connectivity repository.
+
+-Creation of the detail product view.
+
+-Protection of eventual connectivity for the listproduct, searchproduct and detailproduct view.
+
+-Creation of the view for UserInfo.
+
+-Creation of all the product detail info
+
+-Creation of the product search cache functionality.
+
+-Creation of the cache structure.
+
+-Creation of the location connectivity.
+
+-Disk cache used by glide on the list product.
 
 ### Juan Felipe's contributions:
 
