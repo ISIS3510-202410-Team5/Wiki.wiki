@@ -44,6 +44,14 @@ At last, the cart has for the loading of its content. This strategy is hard to e
 * Cache for images using glide
 
 ### Specify what are your BQs for this sprint.
+- BQ: How many diferent books have been posted for sale by category in the last month?
+It is a type 4 question because it benefits mostly vendors and stakeholders. It benefits them by showing data about popular types of products, in which then, these vendors can plan market strategies to increase their sales in the app.  
+  
+- BQ: How many items have been bought in the last month?
+It could be considered a type 3 question because it directly correlates with how much the users are using the buy feature from the shoppingCart. And according to these, be able to adjust things like space reserved for the shopping cart and such.  
+  
+- BQ: How many users, classified by semester and career, have an active account in the app in the last month?
+This is a type 4 questions, because vendors can use this information to segmentate their products or develop new strategies to increase their sales by targeting specific types of users in the app
 
 ### Specify what is your eventual connectivity strategy(ies).
 
