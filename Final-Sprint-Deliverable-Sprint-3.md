@@ -40,6 +40,7 @@ Within these views, actually the main functionality that in the case of both is 
 ### Specify what is your eventual connectivity strategy(ies).
 
 -On Login, SignUp and info View it is used On demand Strategies with the button as it is explaines above.
+-For the case of the strategies used in the protection of the product listing and product search views were: For the case of the connection verification strategies, it was both on demand, for the opening of the view, and back to back service for the case of the view as such. Then, for the case of the cache strategies were the Network falling back to cache, since if the connection is dropped the user is shown the last available update of the books. In addition, the Cached on network response strategy was used, since whenever there is a connection, a duplicate of the list of products in the application's cache will be made. Then, for the case of storage type, a disk cache was used with glide, and a cache in ram, created from 0.
 
 ### Specify what is your local storage strategy(ies).
 
