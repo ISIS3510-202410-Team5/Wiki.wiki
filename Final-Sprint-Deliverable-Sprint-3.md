@@ -38,7 +38,7 @@ Within these views, actually the main functionality that in the case of both is 
 # Group Competences:  
 
 ## Ethics Video: 
-The video can be found on the following link:  
+The video can be found on the following link:  https://youtu.be/DPQXpAWEkfk
 
 ## Note about Group Milestones: The group milestone is used normally for labors that dont require code and dont require the attachment of a new branch. Please take into account this information about this milestone. These milestones are all in the kotlin-code repository
 
