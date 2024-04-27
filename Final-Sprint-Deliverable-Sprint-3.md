@@ -50,9 +50,9 @@ The video can be found on the following link:
 
 -Creation of the bucket for the post Items.
 
--Creation of button for displaying images of the galery.
+-Creation of button and funtionality for displaying images of the galery.
 
--Creation of button for Uploading displayed images to the buckets
+-Creation of button and funtionality for Uploading displayed images to the buckets
 
 -Local Storage of the images captured with camera.
 
