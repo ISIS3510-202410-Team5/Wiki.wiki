@@ -40,7 +40,7 @@ Within these views, actually the main functionality that in the case of both is 
 ## Ethics Video: 
 The video can be found on the following link:  
 
-## Note about Group Milestones: The group milestone is used normally for labors that dont require code and dont require the attachment of a new branch. Please take into account this information about this milestone. 
+## Note about Group Milestones: The group milestone is used normally for labors that dont require code and dont require the attachment of a new branch. Please take into account this information about this milestone. These milestones are all in the kotlin-code repository
 
 ## List of Contributions  
 
