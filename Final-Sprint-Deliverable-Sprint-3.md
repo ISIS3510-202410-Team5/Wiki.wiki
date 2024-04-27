@@ -23,6 +23,9 @@ Within these views, actually the main functionality that in the case of both is 
 * Use of Accelerometer sensors to navigate from the Home screen to Publish screen
 * Use of light sensor to detect when a photo is too dark to be taken.
 * ShoppingCart (able to add products to the shopping cart and remove them)  
+
+***
+
   **Done during Sprint 3**  
 * Detail Product Screen
 * Aditional Screen in Sign-up to register user information
