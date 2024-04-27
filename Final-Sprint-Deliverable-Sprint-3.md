@@ -89,12 +89,17 @@ The video can be found on the following link:  https://youtu.be/DPQXpAWEkfk
 ## List of Contributions  
 
 ### Martín's contributions:
-- sharedPreferences usage and modification screen to edit shake threshold
-- RoomDB for shoppingCart contents in ofline mode
-- Firebase firestore settings
-- Protection for home, Publis product and shopping cart screens when there is no conection
-- Editing and uploading the Ethics component video
-- 
+- sharedPreferences usage and modification screen to edit shake threshold  
+
+- RoomDB for shoppingCart contents in ofline mode  
+
+- Firebase firestore settings  
+
+- Protection for home, Publis product and shopping cart screens when there is no conection  
+
+- Editing and uploading the Ethics component video  
+
+- Analytics Pipeline for Type 2 questions left over from Sprint 2
 
 
 ### Samuel's contributions:
