@@ -38,6 +38,8 @@ f. Specify what is your caching strategy(ies).
 ## Ethics Video: 
 The video can be found on the following link:  
 
+## Note about Group Milestones: The group milestone is used normally for labors that dont require code and dont require the attachment of a new branch. Please take into account this information about this milestone. 
+
 ## List of Contributions  
 
 ### Martín's contributions:
