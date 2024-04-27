@@ -28,10 +28,17 @@ The video can be found on the following link:
 ### Juan Felipe's contributions:
 
 -Creation of the bucket for the post Items.
+
 -Creation of button for displaying images of the galery.
+
 -Creation of button for Uploading displayed images to the buckets
+
 -Local Storage of the images captured with camera.
+
 -Protection of eventual connectivity for the Login,SignUp and UserInfo views.
+
 -Creation of the view for UserInfo.
+
 -Creation of all the user info Functionality.
+
 -Creation of new collection for users information and also added more fields and a new dto named UduarioDTO.
