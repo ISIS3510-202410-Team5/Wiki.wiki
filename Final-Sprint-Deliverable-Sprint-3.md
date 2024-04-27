@@ -46,6 +46,8 @@ Within these views, actually the main functionality that in the case of both is 
 
 -For local storage in images when a picture is taken it is saved in disk.
 
+-For local management or local strategies. Shared preferences were used, where this method is used to save the meters or distance that the user wants to filter the products when the filtering by location is activated, in the product search view.
+
 ### Specify what is your multi-threading strategy(ies).
 
 -For displaying the image it is used a launcher which it is used to pick an image from the galery in a asynchronously way, this makes that then the image is handled in an async way on the main thread when picked an image.
