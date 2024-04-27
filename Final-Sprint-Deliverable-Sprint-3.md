@@ -93,38 +93,38 @@ The video can be found on the following link:  https://youtu.be/DPQXpAWEkfk
 
 ### Samuel's contributions:
 
--Creation of the connectivity repository.
+- Creation of the connectivity repository.
 
--Creation of the detail product view.
+- Creation of the detail product view.
 
--Protection of eventual connectivity for the listproduct, searchproduct and detailproduct view.
+- Protection of eventual connectivity for the listproduct, searchproduct and detailproduct view.
 
--Creation of the view for UserInfo.
+- Creation of the view for UserInfo.
 
--Creation of all the product detail info
+- Creation of all the product detail info
 
--Creation of the product search cache functionality.
+- Creation of the product search cache functionality.
 
--Creation of the cache structure.
+- Creation of the cache structure.
 
--Creation of the location connectivity.
+- Creation of the location connectivity.
 
--Disk cache used by glide on the list product.
+- Disk cache used by glide on the list product.
 
 ### Juan Felipe's contributions:
 
--Creation of the bucket for the post Items.
+- Creation of the bucket for the post Items.
 
--Creation of button and funtionality for displaying images of the galery.
+- Creation of button and funtionality for displaying images of the galery.
 
--Creation of button and funtionality for Uploading displayed images to the buckets
+- Creation of button and funtionality for Uploading displayed images to the buckets
 
--Local Storage of the images captured with camera.
+- Local Storage of the images captured with camera.
 
--Protection of eventual connectivity for the Login,SignUp and UserInfo views.
+- Protection of eventual connectivity for the Login,SignUp and UserInfo views.
 
--Creation of the view for UserInfo.
+- Creation of the view for UserInfo.
 
--Creation of all the user info Functionality.
+- Creation of all the user info Functionality.
 
--Creation of new collection for users information and also added more fields and a new dto named UduarioDTO.
+- Creation of new collection for users information and also added more fields and a new dto named UduarioDTO.
