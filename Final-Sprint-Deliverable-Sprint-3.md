@@ -15,6 +15,21 @@ Within these views, actually the main functionality that in the case of both is 
 ## 2. List of Functionalities Implemented for the sprint:  
 
 ### List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).
+**Done during Sprint 2**  
+* Navigation between screens
+* Login 
+* Signup
+* Access Firebase Firestore to get available products around you
+* Use of Accelerometer sensors to navigate from the Home screen to Publish screen
+* Use of light sensor to detect when a photo is too dark to be taken.
+* ShoppingCart (able to add products to the shopping cart and remove them)
+**Done during Sprint 3**  
+* Detail Product Screen
+* Aditional Screen in Sign-up to register user information
+* Persistence of shoppingCart
+* Protection of Login, Signup, Home, Search Products, ShoppingCart, PublishProduct screens
+* Persistence of shoppingcart contents
+* Able to buy shoppingCart
 
 ### Specify what are your BQs for this sprint.
 
