@@ -54,6 +54,8 @@ Within these views, actually the main functionality that in the case of both is 
 
 ### Specify what is your caching strategy(ies).
 
+-In the case of caching strategies, the two available ones are used in terms of where the information is stored, which is ram and disk. In the case of ram, a ram structure is created in the app to store the list of products whenever there is a connection. Then, in the case of images, the disk is used, with the glide option. Then, talking about the catching strategies as such, 2 are used as mentioned in the previous paragraph. Again, the strategies used were: Network falling back to cache and Cached on network response. In the case of Network falling back to cache, this is used so that when the user is in the product listing view, if there is a connection, the network version is shown, however, when the connection is lost, the last version of the available list is shown. Then for the Cached on network response strategy is used so that whenever there is connection the product list is duplicated in the structured one created.
+
 
 # Group Competences:  
 
