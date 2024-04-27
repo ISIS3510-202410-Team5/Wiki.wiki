@@ -11,6 +11,27 @@ To protect the Login, SignUp, and UserInfo views, an on-demand verification was 
 
 ## 2. List of Functionalities Implemented for the sprint:  
 
+a. List all the features that you will deliver in this sprint (including those that
+you already had in Sprint 2).
+
+b. Specify what are your BQs for this sprint.
+
+c. Specify what is your eventual connectivity strategy(ies).
+
+-On Login, SignUp and info View it is used On demand Strategies with the button as it is explaines above.
+
+d. Specify what is your local storage strategy(ies).
+
+-For local storage in images when a picture is taken it is saved in disk.
+
+e. Specify what is your multi-threading strategy(ies).
+
+-For displaying the image it is used a launcher which it is used to pick an image from the galery in a asynchronously way, this makes that then the image is handled in an async way on the main thread when picked an image.
+
+-For the Login,SignUp and Info view it is used a coroutine IO because it is used for conection with firebase.
+
+f. Specify what is your caching strategy(ies).
+
 
 # Group Competences:  
 
