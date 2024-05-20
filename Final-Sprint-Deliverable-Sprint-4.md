@@ -47,4 +47,6 @@ some reasons here
 ### Caching Strategies:
 * [[Martín's Caching]]
 * [[Juan's Caching]]
-* [[Samuel's Caching]]
+* [[Samuel's Caching]]  
+
+****
