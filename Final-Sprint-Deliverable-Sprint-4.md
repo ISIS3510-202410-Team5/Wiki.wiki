@@ -81,8 +81,13 @@ The video can be found on the following link: ___
 ## List of Contributions:  
 
 ### Martín's contributions:
-- smth
-- smth
+- Publish Product functionality
+- Upload an image from memory to a bucket in Firebase
+- Cache and persistence of Publish Product form
+- Display recomended cateogories in Home screen
+- Results for a recommended category Screen
+- Persistence in RoomDB of Categories
+- Caching products by category
 
 ### Samuel's contributions:
 - smth
