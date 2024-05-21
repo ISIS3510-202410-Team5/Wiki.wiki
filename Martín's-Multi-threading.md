@@ -1,0 +1,5 @@
+# From Sprint 3:
+- The connection to the RoomDB has to be done through coroutines using IO Dispatchers. Furthermore, the contents brought by the roomDB, have to be mapped to classes that the UI can interpret. Due to this, coroutines using Default Dispatchers are used to make this traduction. At last, the updating of the objects used for the UI are done with Main Dispatchers. So, to put it in a way, In the main thread of UI, calls to the database are done through IO Coroutines, these then fire Default Dispatchers coroutines in order to map content.
+- For the navegation from Home to Publish Product, a Accelerometer sensor listener is registered as soon the app opens the home screen. Then, the callback function onSensorChange, runs Default Coroutine to get the values of the listener and make a mathematical calculation. Then, if the result of this calculation is higher than a threshold value, it fires a coroutine with Main Dispatcher to navigate from Home to publish product.
+
+# For Sprint 4:
