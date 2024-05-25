@@ -1,10 +1,12 @@
 # Final Sprint Deliverable
 
 ## App's value proposition:  
-some reasons here  
-
-## Micro-optimization strategies
-
+The value proposition that we developed during the first sprint, indicated that it gives space for students in search of academic resources to connect with buyers that have the academic resources they are looking for. Thanks to the post product and search products functionalities, this can be done in a confortable and easy way for our users. For the business questions, specifically the type 2 questions implemented, help the user reassure that his needs are being met, and that they can other products that they may need basing of related products and the products most bought by other students.  
+The app has two main sources of revenue. The first one consists in commissions of sales inside the app. The second revenue source consists in alliances with common brands that university students know or frequently buy from. (for items like stationary). The first revenue source is common practice within the market of marketplace apps. The second revenue source was selected because the first one may not be enough due to low sales during the app launch and life period. We believe that this revenue model keeps the value proposition for both the team and our users. Due to not taking considerable part of sales between users, we mantain the app open for new users.  
+For collected data, we keep information about the purchases of users, and products published. With this information we use them to help connect users with products that they may want in order to improve their experience in the app. 
+## Micro-optimization strategies  
+Due to time limitations, we where not able to implement fully micro-optimizations strategies within the app fully.  
+We followed the recommendations of not using iterators for the collections of products that are displayed in the app through the search screeen, shopping Kart and so on. 
 ## Functionalities and design details implemented: 
 
 ### Features:
