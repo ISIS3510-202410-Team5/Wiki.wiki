@@ -39,9 +39,9 @@ some reasons here
 ### BQs implemented:
 **Done during Sprint 2**
 
-* ¿What are the closests products near my location? . We considered this question a type 2 because the user is the one that consumes the answer of the question. Furthermore, their experience is enhanced by being able to filter his options with products that are around him
+* BQ: What are the closest products near my location? . We considered this question a type 2 because the user is the one that consumes the answer of the question. Furthermore, their experience is enhanced by being able to filter his options with products that are around him
 
-* ¿How many other students have found resources in the app? This is a type 2 question. It is shown to the user with the objective of giving a sense of security. To assure the user that, just like N number of students have solved their academic resource problem, the user will find what they need for their study.
+* BQ: How many other students have found resources in the app? This is a type 2 question. It is shown to the user with the objective of giving a sense of security. To assure the user that, just like N number of students have solved their academic resource problem, the user will find what they need for their study.
 ***
 **Done during Sprint 3**
 * BQ: How many diferent books have been posted for sale by category in the last month? It is a type 4 question because it benefits mostly vendors and stakeholders. It benefits them by showing data about popular types of products, in which then, these vendors can plan market strategies to increase their sales in the app.
