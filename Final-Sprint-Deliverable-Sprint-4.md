@@ -88,7 +88,7 @@ The video can be found on the following link: ___
 - Results for a recommended category Screen
 - Persistence in RoomDB of Categories
 - Caching products by category
-
+- Protecting UploadImage and other part of the HomeScreen
 ### Samuel's contributions:
 - smth
 - smth
