@@ -44,7 +44,9 @@ We followed the recommendations of not using iterators for the collections of pr
 * UsuarioDTO created
 * Use of Glide for profile image
 * Recovery Password view-Edit user data view-Edit User image view
-* `Aqui poner las demas`
+* Start a chat with a product owner
+* Intercat via chat with a client
+* See al the chat details
 
 ### BQs implemented:
 **Done during Sprint 2**
@@ -103,8 +105,15 @@ The video can be found on the following link: https://youtu.be/M7Oo5QCUjTE
 - Caching products by category
 - Protecting UploadImage and other part of the HomeScreen
 ### Samuel's contributions:
-- smth
-- smth
+- Start a chat with a product owner
+- Send messages on real time
+- See al the active chats a user have
+- Receive messages on real time
+- See al the chat information
+- See al the other persons information related to the product
+- All the list chat view
+- All the chat view
+- All the information chat view
 
 ### Juan Felipe's contributions:
 - Added profile for user With its views
