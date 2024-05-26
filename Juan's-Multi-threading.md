@@ -1,0 +1,3 @@
+- The first multithread used in this Sprint is a IO multithread used for editing the information that the user wants to change and this is used mainly to makes changed on the collection on firebase so we choose IO because of the networking this have to do.
+
+- The second multithread used is a Main multithread use for seeing the user profile picture on full screen, since the function is painting an image we dont want that the UI gets block during this process that why we picked a thread of the type main for covering this function.
