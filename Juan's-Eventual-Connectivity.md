@@ -1,0 +1,1 @@
+This sprint I focused on protecting 3 views of the application by checking eventual connectivity on deman 
