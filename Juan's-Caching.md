@@ -1,0 +1,1 @@
+The caching strategy used is the usage of glide for the profile image the user wants to pick, so the user needs to have the URL of the image on his profile to change his image profile when he paste the url on the designed box and press the save button we use glide to download and make the print of the image, so glide uses its cache strategy for this part. 
