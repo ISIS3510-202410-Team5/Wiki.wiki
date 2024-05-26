@@ -36,14 +36,14 @@ We followed the recommendations of not using iterators for the collections of pr
 * Cache the contents of the post product form
 * Persist the contents of the post product form
 * Display the recomended categories in the home screen and then show the products of said category
-*Added profile for user With its views
-*Password Recovery option
-*Added image for user profile
-*Editing user info 
-*Added new info for the user
-*UsuarioDTO created
-*Use of Glide for profile image
-*Recovery Password view-Edit user data view-Edit User image view
+* Added profile for user With its views
+* Password Recovery option
+* Added image for user profile
+* Editing user info 
+* Added new info for the user
+* UsuarioDTO created
+* Use of Glide for profile image
+* Recovery Password view-Edit user data view-Edit User image view
 * `Aqui poner las demas`
 
 ### BQs implemented:
