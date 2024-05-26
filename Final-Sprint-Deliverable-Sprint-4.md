@@ -107,5 +107,12 @@ The video can be found on the following link: ___
 - smth
 
 ### Juan Felipe's contributions:
-- smth
-- smth
+- Added profile for user With its views
+- Password Recovery option
+- Added image for user profile
+- Editing user info 
+- Added new info for the user
+- UsuarioDTO created
+- Use of Glide for profile image
+- Recovery Password view-Edit user data view-Edit User image view
+
