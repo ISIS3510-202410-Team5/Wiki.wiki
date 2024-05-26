@@ -1,0 +1,3 @@
+-List of chats
+-View of an specific chat
+-Information of the chat (detail chat)
