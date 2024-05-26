@@ -85,6 +85,13 @@ We followed the recommendations of not using iterators for the collections of pr
 * [[Juan's Caching]]
 * [[Samuel's Caching]]  
 
+### Implemented Views for Sprint 4:
+
+* [[Martín's Views]]
+* [[Juan's Views]]
+* [[Samuel's Views]]  
+
+
 ***
 # Group Competences:
 
